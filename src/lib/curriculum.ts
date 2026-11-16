@@ -10,6 +10,7 @@ import jsFundIndex from "@/data/indexes/js-fundamentals.json";
 import cppFundIndex from "@/data/indexes/cpp-fundamentals.json";
 import sqlFundIndex from "@/data/indexes/sql-fundamentals.json";
 import postgresqlIndex from "@/data/indexes/postgresql.json";
+import sqlPracticeIndex from "@/data/indexes/sql-practice.json";
 import manifestJson from "@/data/indexes/manifest.json";
 
 import { SubjectIndex, SubjectSummary, SubjectProgressRecord } from "@/types/curriculum";
@@ -17,6 +18,7 @@ import { SubjectIndex, SubjectSummary, SubjectProgressRecord } from "@/types/cur
 const ALL_INDEXES: Record<string, SubjectIndex> = {
   javascript: jsIndex as SubjectIndex,
   sql: sqlIndex as SubjectIndex,
+  "sql-practice": sqlPracticeIndex as SubjectIndex,
   nodejs: nodejsIndex as SubjectIndex,
   react: reactIndex as SubjectIndex,
   mongodb: mongodbIndex as SubjectIndex,

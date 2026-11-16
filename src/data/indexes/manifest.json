@@ -16,6 +16,14 @@
     "fileSizeKb": "21.5"
   },
   {
+    "id": "sql-practice",
+    "name": "LeetCode SQL Practice",
+    "category": "practice_blueprints",
+    "totalQuestions": 30,
+    "sectionCount": 2,
+    "fileSizeKb": "14.0"
+  },
+  {
     "id": "nodejs",
     "name": "Node.js & Express.js",
     "category": "interview_qa",

@@ -257,9 +257,96 @@ function parseHandbookChapters(sub) {
   };
 }
 
+function parseSqlPractice(sub) {
+  const filePath = path.join(ROOT_DIR, sub.file);
+  const content = fs.readFileSync(filePath, 'utf8');
+  const lines = content.split('\n');
+
+  const sections = [];
+  let currentSection = null;
+  let sectionIndex = 1;
+  let allQuestions = [];
+  let globalCount = 0;
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+
+    // Section header (Part 2 or Part 3)
+    if (line.startsWith('## Part 2:') || line.startsWith('## Part 3:')) {
+      const secName = line.replace(/^##\s+/, '').trim();
+      currentSection = {
+        id: sectionIndex++,
+        name: secName.replace(/^Part\s+\d+:\s*/, ''),
+        fullName: secName,
+        range: '',
+        questionCount: 0,
+        questions: [],
+      };
+      sections.push(currentSection);
+      continue;
+    }
+
+    // Ignore Part 1 or Summary Cheat Sheet
+    if (line.startsWith('## ') && !line.startsWith('## Part 2:') && !line.startsWith('## Part 3:')) {
+      currentSection = null;
+      continue;
+    }
+
+    if (!currentSection) continue;
+
+    // Matches: ### 1. 🔴 P0 [MED] [LC 550: Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/)
+    const m = line.match(/^###\s+(\d+)\.\s*(🔴\s*P0|🟠\s*P1|🟡\s*P2|🟢\s*P2)?\s*(\[[A-Z]+\])?\s*\[([^\]]+)\]\((https:\/\/leetcode\.com\/problems\/[^\)]+)\)/i);
+    if (m) {
+      globalCount++;
+      const localNum = parseInt(m[1], 10);
+      const priorityRaw = m[2] || '';
+      const priority = priorityRaw.includes('P0') ? 'P0' : priorityRaw.includes('P1') ? 'P1' : 'P2';
+      const difficulty = m[3] ? m[3].replace(/[\[\]]/g, '') : 'MED';
+      const title = m[4].trim();
+      const leetcodeUrl = m[5].trim();
+      const githubUrl = `${GITHUB_REPO_BASE}/${sub.file}#${localNum}-${slugify(title.slice(0, 50))}`;
+
+      const qObj = {
+        number: globalCount,
+        label: `#${globalCount}`,
+        title: `${title} [${difficulty}]`,
+        priority,
+        type: 'Q',
+        sectionId: currentSection.id,
+        leetcodeUrl,
+        githubUrl,
+      };
+
+      currentSection.questions.push(qObj);
+      allQuestions.push(qObj);
+    }
+  }
+
+  // Compute ranges for valid sections
+  sections.forEach((s) => {
+    s.questionCount = s.questions.length;
+    if (s.questions.length > 0) {
+      const firstQ = s.questions[0].number;
+      const lastQ = s.questions[s.questions.length - 1].number;
+      s.range = `#${firstQ} – #${lastQ}`;
+    }
+  });
+
+  return {
+    id: sub.id,
+    name: sub.name,
+    category: 'practice_blueprints',
+    totalQuestions: allQuestions.length,
+    githubFilePath: sub.file,
+    githubUrl: `${GITHUB_REPO_BASE}/${sub.file}`,
+    sections: sections.filter((s) => s.questions.length > 0),
+  };
+}
+
 const SUBJECT_CONFIGS = [
   { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
   { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions },
+  { id: 'sql-practice', name: 'LeetCode SQL Practice', file: 'sql/sql-must-practice-leetcode.md', parser: parseSqlPractice },
   { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions },
   { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions },
   { id: 'mongodb', name: 'MongoDB', file: 'mongodb/mongodb-interview-questions.md', parser: parseStandardQuestions },
