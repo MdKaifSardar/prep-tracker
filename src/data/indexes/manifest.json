@@ -11,17 +11,9 @@
     "id": "sql",
     "name": "SQL & Query Engineering",
     "category": "interview_qa",
-    "totalQuestions": 40,
-    "sectionCount": 8,
-    "fileSizeKb": "21.5"
-  },
-  {
-    "id": "sql-practice",
-    "name": "LeetCode SQL Practice",
-    "category": "practice_blueprints",
-    "totalQuestions": 30,
-    "sectionCount": 2,
-    "fileSizeKb": "14.0"
+    "totalQuestions": 70,
+    "sectionCount": 10,
+    "fileSizeKb": "37.6"
   },
   {
     "id": "nodejs",
@@ -102,5 +94,13 @@
     "totalQuestions": 18,
     "sectionCount": 5,
     "fileSizeKb": "9.9"
+  },
+  {
+    "id": "java-oop",
+    "name": "Java & OOP",
+    "category": "interview_qa",
+    "totalQuestions": 40,
+    "sectionCount": 10,
+    "fileSizeKb": "22.2"
   }
 ]

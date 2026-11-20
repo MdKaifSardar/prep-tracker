@@ -1,0 +1,420 @@
+{
+  "id": "java-oop",
+  "name": "Java & OOP",
+  "category": "interview_qa",
+  "totalQuestions": 40,
+  "githubFilePath": "java/java-oop-interview-questions.md",
+  "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md",
+  "sections": [
+    {
+      "id": 1,
+      "name": "OOP Foundations in Java",
+      "fullName": "1. OOP Foundations in Java",
+      "range": "#1 – #5",
+      "questionCount": 5,
+      "questions": [
+        {
+          "number": 1,
+          "title": "What are the four core pillars of Object-Oriented Programming (Encapsulation, Abstraction, Inheritance, Polymorphism), and how does Java specifically implement and enforce each one?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 1,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#1-what-are-the-four-core-pillars-of-object-oriented-programmin"
+        },
+        {
+          "number": 2,
+          "title": "What is the difference between compile-time polymorphism (method overloading) and runtime polymorphism (method overriding), and how does the JVM resolve overridden methods at runtime using the Virtual Method Table (vtable) and dynamic method dispatch?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 1,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#2-what-is-the-difference-between-compile-time-polymorphism-me"
+        },
+        {
+          "number": 3,
+          "title": "Why does object-oriented design favor Composition over Inheritance (\"HAS-A\" vs \"IS-A\"), and why does Java intentionally forbid multiple inheritance of classes (the Diamond Problem)?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 1,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#3-why-does-object-oriented-design-favor-composition-over-inher"
+        },
+        {
+          "number": 4,
+          "title": "What is the difference between `super()` and `this()`, and can you override `private`, `static`, or `final` methods in Java? Why or why not?",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 1,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#4-what-is-the-difference-between-super-and-this-and-c"
+        },
+        {
+          "number": 5,
+          "title": "What are the five SOLID design principles, and how do you concretely apply each principle in Java object-oriented architecture?",
+          "priority": "P1",
+          "type": "D",
+          "sectionId": 1,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#5-what-are-the-five-solid-design-principles-and-how-do-you-co"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Interfaces, Abstract Classes & Modern Types",
+      "fullName": "2. Interfaces, Abstract Classes & Modern Types",
+      "range": "#6 – #10",
+      "questionCount": 5,
+      "questions": [
+        {
+          "number": 6,
+          "title": "What is the exact difference between an `abstract class` and an `interface` in Java, and what design heuristics dictate choosing one over the other?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 2,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#6-what-is-the-exact-difference-between-an-abstract-class-and"
+        },
+        {
+          "number": 7,
+          "title": "How did Java 8 and Java 9 expand interfaces with `default`, `static`, and `private` methods, and how does the compiler resolve multiple inheritance conflicts between two interfaces with identical default methods?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 2,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#7-how-did-java-8-and-java-9-expand-interfaces-with-default"
+        },
+        {
+          "number": 8,
+          "title": "What is a Functional Interface, what does the `@FunctionalInterface` annotation enforce, and what are the standard built-in functional interfaces in `java.util.function` (`Predicate`, `Function`, `Consumer`, `Supplier`)?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 2,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#8-what-is-a-functional-interface-what-does-the-functionalin"
+        },
+        {
+          "number": 9,
+          "title": "What are Marker Interfaces (e.g., `Serializable`, `Cloneable`, `Remote`), how do they work without declaring any methods, and why have modern annotations largely replaced them?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 2,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#9-what-are-marker-interfaces-eg-serializable-cloneable"
+        },
+        {
+          "number": 10,
+          "title": "What are Records (`record`, Java 16+) and Sealed Classes (`sealed`/`permits`, Java 17+), and how do they eliminate boilerplate and restrict algebraic class hierarchies?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 2,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#10-what-are-records-record-java-16-and-sealed-classes-s"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Core Java & JVM Architecture",
+      "fullName": "3. Core Java & JVM Architecture",
+      "range": "#11 – #15",
+      "questionCount": 5,
+      "questions": [
+        {
+          "number": 11,
+          "title": "What is the architectural difference between the JDK, JRE, and JVM, and how does the JIT (Just-In-Time) compiler optimize Java bytecode into native machine code at runtime?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 3,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#11-what-is-the-architectural-difference-between-the-jdk-jre-a"
+        },
+        {
+          "number": 12,
+          "title": "What is the difference between Stack Memory and Heap Memory in the JVM, what resides in each, and what runtime errors occur when either is exhausted (`StackOverflowError` vs `OutOfMemoryError`)?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 3,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#12-what-is-the-difference-between-stack-memory-and-heap-memory"
+        },
+        {
+          "number": 13,
+          "title": "Is Java pass-by-value or pass-by-reference? What exact memory manipulation occurs when an object reference is passed to a method and reassigned versus when its internal fields are mutated?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 3,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#13-is-java-pass-by-value-or-pass-by-reference-what-exact-memor"
+        },
+        {
+          "number": 14,
+          "title": "What are Java's four access modifiers (`public`, `protected`, default/package-private, `private`), and what is their visibility across packages and subclasses?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 3,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#14-what-are-javas-four-access-modifiers-public-protected"
+        },
+        {
+          "number": 15,
+          "title": "What does the `final` keyword enforce when applied to a local variable/field, a method, and a class?",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 3,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#15-what-does-the-final-keyword-enforce-when-applied-to-a-loca"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Object Equality, Immutability & Strings",
+      "fullName": "4. Object Equality, Immutability & Strings",
+      "range": "#16 – #18",
+      "questionCount": 3,
+      "questions": [
+        {
+          "number": 16,
+          "title": "What is the contract between `equals()` and `hashCode()` in `java.lang.Object`, what breaks if you override `equals()` without `hashCode()` when using hash-based collections (`HashMap`, `HashSet`), and how does `==` differ from `.equals()`?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 4,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#16-what-is-the-contract-between-equals-and-hashcode-in"
+        },
+        {
+          "number": 17,
+          "title": "Why are `String` objects immutable in Java, how does the String Constant Pool save memory, and what are the performance and thread-safety differences between `String`, `StringBuilder`, and `StringBuffer`?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 4,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#17-why-are-string-objects-immutable-in-java-how-does-the-str"
+        },
+        {
+          "number": 18,
+          "title": "How do you construct a truly immutable class in Java (the 5 essential design rules: `final class`, private final fields, no setters, deep copy in constructor, deep copy in getters)?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 4,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#18-how-do-you-construct-a-truly-immutable-class-in-java-the-5"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Memory Management & Garbage Collection",
+      "fullName": "5. Memory Management & Garbage Collection",
+      "range": "#19 – #21",
+      "questionCount": 3,
+      "questions": [
+        {
+          "number": 19,
+          "title": "How does Garbage Collection work in HotSpot JVM (Generational hypothesis: Young Gen Eden/Survivor spaces vs Old Gen / Tenured), and what constitutes a Garbage Collection Root (GC Root)?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 5,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#19-how-does-garbage-collection-work-in-hotspot-jvm-generationa"
+        },
+        {
+          "number": 20,
+          "title": "Can a memory leak still occur in Java despite automatic Garbage Collection? Provide real-world scenarios (unclosed streams, static collection buildup, improper `equals`/`hashCode` keys, thread-local variables).",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 5,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#20-can-a-memory-leak-still-occur-in-java-despite-automatic-garb"
+        },
+        {
+          "number": 21,
+          "title": "What does `System.gc()` do, why is the `finalize()` method deprecated and dangerous, and what modern alternative (`Cleaner` / `PhantomReference`) does Java provide?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 5,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#21-what-does-systemgc-do-why-is-the-finalize-method-d"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Exception Handling & Resource Safety",
+      "fullName": "6. Exception Handling & Resource Safety",
+      "range": "#22 – #24",
+      "questionCount": 3,
+      "questions": [
+        {
+          "number": 22,
+          "title": "What is the Java Exception hierarchy (`Throwable` → `Error` vs `Exception`), and what is the exact operational and architectural difference between Checked Exceptions and Unchecked (Runtime) Exceptions?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 6,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#22-what-is-the-java-exception-hierarchy-throwable-error"
+        },
+        {
+          "number": 23,
+          "title": "How does `try-with-resources` work, what contract does the `AutoCloseable` interface mandate, and how are suppressed exceptions handled when both the try-block and auto-close throw?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 6,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#23-how-does-try-with-resources-work-what-contract-does-the"
+        },
+        {
+          "number": 24,
+          "title": "Does the `finally` block always execute in Java? In what specific JVM edge-case scenarios will `finally` fail to run?",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 6,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#24-does-the-finally-block-always-execute-in-java-in-what-spe"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Java Collections Framework",
+      "fullName": "7. Java Collections Framework",
+      "range": "#25 – #30",
+      "questionCount": 6,
+      "questions": [
+        {
+          "number": 25,
+          "title": "What is the structural hierarchy of the Java Collections Framework (`Iterable` → `Collection` → `List`, `Set`, `Queue`, and the separate `Map` hierarchy)?",
+          "priority": "P0",
+          "type": "D",
+          "sectionId": 7,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#25-what-is-the-structural-hierarchy-of-the-java-collections-fra"
+        },
+        {
+          "number": 26,
+          "title": "What are the differences between `ArrayList` and `LinkedList` regarding underlying data structures, time complexity for indexing vs insertions/deletions, and cache locality?",
+          "priority": "P0",
+          "type": "P",
+          "sectionId": 7,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#26-what-are-the-differences-between-arraylist-and-linkedlist"
+        },
+        {
+          "number": 27,
+          "title": "How does `HashMap` work internally in Java 8+ (hashing function, bucket indexing, collision resolution via singly-linked lists, and treeification into Red-Black Trees at `TREEIFY_THRESHOLD = 8`)?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 7,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#27-how-does-hashmap-work-internally-in-java-8-hashing-funct"
+        },
+        {
+          "number": 28,
+          "title": "What is the difference between `HashMap`, `Hashtable`, and `ConcurrentHashMap`? How does `ConcurrentHashMap` achieve thread-safe reads and writes without locking the entire map (CAS + synchronized bucket heads)?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 7,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#28-what-is-the-difference-between-hashmap-hashtable-and"
+        },
+        {
+          "number": 29,
+          "title": "What is the difference between `Comparable<T>` (`compareTo`) and `Comparator<T>` (`compare`), and how do you write custom sorting logic using lambda comparator chains?",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 7,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#29-what-is-the-difference-between-comparablet-compareto"
+        },
+        {
+          "number": 30,
+          "title": "Why does a `Set` reject duplicate elements, and how does `HashSet` internally leverage a backing `HashMap` and dummy presentation object (`PRESENT`) to achieve its guarantees?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 7,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#30-why-does-a-set-reject-duplicate-elements-and-how-does-ha"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Generics & Type Safety",
+      "fullName": "8. Generics & Type Safety",
+      "range": "#31 – #32",
+      "questionCount": 2,
+      "questions": [
+        {
+          "number": 31,
+          "title": "What is Type Erasure in Java Generics, why was it implemented for backward compatibility with pre-Java 5 bytecode, and why does it prevent generic array creation (`new T[]`) or primitive type arguments?",
+          "priority": "P0",
+          "type": "C",
+          "sectionId": 8,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#31-what-is-type-erasure-in-java-generics-why-was-it-implemente"
+        },
+        {
+          "number": 32,
+          "title": "What are upper-bounded (`? extends T`) and lower-bounded (`? super T`) wildcards, and how does the PECS guideline (\"Producer Extends, Consumer Super\") dictate their usage in API design?",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 8,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#32-what-are-upper-bounded-extends-t-and-lower-bounded"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Multithreading & Concurrency Basics",
+      "fullName": "9. Multithreading & Concurrency Basics",
+      "range": "#33 – #37",
+      "questionCount": 5,
+      "questions": [
+        {
+          "number": 33,
+          "title": "What are the different ways to create and execute a thread in Java (`Thread` class, `Runnable` interface, `Callable<V>` interface), and what is the difference between calling `.start()` versus `.run()`?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#33-what-are-the-different-ways-to-create-and-execute-a-thread-i"
+        },
+        {
+          "number": 34,
+          "title": "How does the `synchronized` keyword work in Java (method vs block locking, monitor locks, reentrancy), and what four conditions must be met for a Deadlock to occur?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#34-how-does-the-synchronized-keyword-work-in-java-method-vs"
+        },
+        {
+          "number": 35,
+          "title": "What guarantees does the `volatile` keyword provide under the Java Memory Model (Visibility and Instruction Reordering prevention / happens-before relationship), and why does `volatile` NOT guarantee atomicity (e.g., `count++`)?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#35-what-guarantees-does-the-volatile-keyword-provide-under-th"
+        },
+        {
+          "number": 36,
+          "title": "What is the `ExecutorService` and Thread Pool pattern, what are the common thread pool factory types in `Executors`, and why should production applications avoid unbounded thread pools?",
+          "priority": "P1",
+          "type": "D",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#36-what-is-the-executorservice-and-thread-pool-pattern-what"
+        },
+        {
+          "number": 37,
+          "title": "What are Virtual Threads (Project Loom, Java 21+), how do they decouple carrier OS threads from lightweight user-mode tasks, and how do they alter high-throughput server architecture?",
+          "priority": "P1",
+          "type": "C",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#37-what-are-virtual-threads-project-loom-java-21-how-do-th"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Java 8+ Functional Programming & Modern Features",
+      "fullName": "10. Java 8+ Functional Programming & Modern Features",
+      "range": "#38 – #40",
+      "questionCount": 3,
+      "questions": [
+        {
+          "number": 38,
+          "title": "How does the Java Streams API work (Source → Intermediate Operations → Terminal Operation), why are streams lazy, and how do Streams differ from traditional Collections?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#38-how-does-the-java-streams-api-work-source-intermediate-op"
+        },
+        {
+          "number": 39,
+          "title": "What are the mechanics and differences between common Stream operations: `map()`, `filter()`, `flatMap()`, `reduce()`, and `collect()` (`Collectors.groupingBy`, `toList`)?",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#39-what-are-the-mechanics-and-differences-between-common-stream"
+        },
+        {
+          "number": 40,
+          "title": "What is `Optional<T>`, what problems was it designed to solve, and what anti-patterns should be avoided when using it (e.g., calling `.get()` without check, serializing `Optional`, using it in method parameters or field members)?",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/java/java-oop-interview-questions.md#40-what-is-optionalt-what-problems-was-it-designed-to-solv"
+        }
+      ]
+    }
+  ]
+}

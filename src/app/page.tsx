@@ -11,6 +11,7 @@ import {
   addDoc,
   deleteDoc,
   setDoc,
+  updateDoc,
   doc,
 } from "firebase/firestore";
 import { Topic, DailyLog, KPIStats } from "@/types";
@@ -51,12 +52,37 @@ export default function DashboardPage() {
 
     // 1. Listen to Topics
     const topicsRef = collection(db, "topics");
+    const obsoleteTopicIds = new Set(["sql-practice", "sql_practice"]);
+
     const unsubscribeTopics = onSnapshot(
       topicsRef,
       (snapshot) => {
         const topicList: Topic[] = [];
         snapshot.forEach((docSnap) => {
-          topicList.push({ id: docSnap.id, ...docSnap.data() } as Topic);
+          const data = docSnap.data() as Topic;
+          const isObsolete =
+            obsoleteTopicIds.has(docSnap.id) ||
+            obsoleteTopicIds.has(data?.id) ||
+            docSnap.id.toLowerCase().includes("sql-practice") ||
+            docSnap.id.toLowerCase().includes("sql_practice") ||
+            (data?.name && (
+              data.name.toLowerCase().includes("sql practice") ||
+              data.name.toLowerCase().includes("leetcode sql")
+            ));
+
+          if (isObsolete) {
+            // Self-healing: auto-delete obsolete legacy topic from Firestore
+            deleteDoc(doc(db, "topics", docSnap.id)).catch(console.error);
+            return;
+          }
+
+          // Auto-migrate SQL target to 70 if it was still at the old 40
+          if (docSnap.id === "sql" && data.target === 40) {
+            setDoc(doc(db, "topics", "sql"), { target: 70 }, { merge: true }).catch(console.error);
+            data.target = 70;
+          }
+
+          topicList.push({ ...data, id: docSnap.id });
         });
         setTopics(topicList.length > 0 ? topicList : DEFAULT_TOPICS);
       },
@@ -78,7 +104,25 @@ export default function DashboardPage() {
       (snapshot) => {
         const logList: DailyLog[] = [];
         snapshot.forEach((docSnap) => {
-          logList.push({ id: docSnap.id, ...docSnap.data() } as DailyLog);
+          const logData = docSnap.data() as DailyLog;
+          const isLegacySqlPractice =
+            logData.topicId === "sql-practice" ||
+            logData.topicId === "sql_practice" ||
+            (logData.topicName && (
+              logData.topicName.toLowerCase().includes("sql practice") ||
+              logData.topicName.toLowerCase().includes("leetcode sql")
+            ));
+
+          if (isLegacySqlPractice) {
+            updateDoc(doc(db, "daily_logs", docSnap.id), {
+              topicId: "sql",
+              topicName: "SQL",
+            }).catch(console.error);
+            logData.topicId = "sql";
+            logData.topicName = "SQL";
+          }
+
+          logList.push({ ...logData, id: docSnap.id });
         });
         setLogs(logList);
         setLoadingData(false);
