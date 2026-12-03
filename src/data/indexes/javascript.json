@@ -2,7 +2,7 @@
   "id": "javascript",
   "name": "JavaScript",
   "category": "interview_qa",
-  "totalQuestions": 73,
+  "totalQuestions": 95,
   "githubFilePath": "javascript/javascript-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md",
   "sections": [
@@ -731,6 +731,235 @@
           "type": "Q",
           "sectionId": 16,
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#73-build-a-stale-request-safe-search-fetcher-using-abortcontro"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "JS Array & String Practice",
+      "fullName": "JS Array & String Practice (22 Drills)",
+      "range": "Drill 01 – Drill 22",
+      "questionCount": 22,
+      "questions": [
+        {
+          "number": 74,
+          "label": "Drill 01",
+          "title": "LeetCode 344: Reverse String",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 75,
+          "label": "Drill 02",
+          "title": "LeetCode 557: Reverse Words in a String III",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 76,
+          "label": "Drill 03",
+          "title": "LeetCode 151: Reverse Words in a String",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 77,
+          "label": "Drill 04",
+          "title": "LeetCode 14: Longest Common Prefix",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 78,
+          "label": "Drill 05",
+          "title": "LeetCode 58: Length of Last Word",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 79,
+          "label": "Drill 06",
+          "title": "LeetCode 443: String Compression",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 80,
+          "label": "Drill 07",
+          "title": "LeetCode 1: Two Sum",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 81,
+          "label": "Drill 08",
+          "title": "LeetCode 217: Contains Duplicate",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 82,
+          "label": "Drill 09",
+          "title": "LeetCode 242: Valid Anagram",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 83,
+          "label": "Drill 10",
+          "title": "LeetCode 49: Group Anagrams",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 84,
+          "label": "Drill 11",
+          "title": "LeetCode 387: First Unique Character in a String",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 85,
+          "label": "Drill 12",
+          "title": "LeetCode 349: Intersection of Two Arrays",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 86,
+          "label": "Drill 13",
+          "title": "LeetCode 125: Valid Palindrome",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 87,
+          "label": "Drill 14",
+          "title": "LeetCode 26: Remove Duplicates from Sorted Array",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 88,
+          "label": "Drill 15",
+          "title": "LeetCode 283: Move Zeroes",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 89,
+          "label": "Drill 16",
+          "title": "LeetCode 88: Merge Sorted Array",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 90,
+          "label": "Drill 17",
+          "title": "LeetCode 189: Rotate Array",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 91,
+          "label": "Drill 18",
+          "title": "LeetCode 268: Missing Number",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 92,
+          "label": "Drill 19",
+          "title": "LeetCode 121: Best Time to Buy and Sell Stock",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 93,
+          "label": "Drill 20",
+          "title": "LeetCode 53: Maximum Subarray",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 94,
+          "label": "Drill 21",
+          "title": "LeetCode 3: Longest Substring Without Repeating Characters",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+        },
+        {
+          "number": 95,
+          "label": "Drill 22",
+          "title": "LeetCode 20: Valid Parentheses",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
         }
       ]
     }

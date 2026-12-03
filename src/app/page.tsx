@@ -52,7 +52,7 @@ export default function DashboardPage() {
 
     // 1. Listen to Topics
     const topicsRef = collection(db, "topics");
-    const obsoleteTopicIds = new Set(["sql-practice", "sql_practice"]);
+    const obsoleteTopicIds = new Set(["sql-practice", "sql_practice", "js-array-string-practice"]);
 
     const unsubscribeTopics = onSnapshot(
       topicsRef,
@@ -82,10 +82,10 @@ export default function DashboardPage() {
             data.target = 70;
           }
 
-          // Auto-sync JavaScript target to 73 after splitting out JS Array & String Practice
-          if (docSnap.id === "javascript" && data.target !== 73) {
-            setDoc(doc(db, "topics", "javascript"), { target: 73 }, { merge: true }).catch(console.error);
-            data.target = 73;
+          // Auto-sync JavaScript target to 95 (73 Core Qs + 22 Array & String Drills)
+          if (docSnap.id === "javascript" && data.target !== 95) {
+            setDoc(doc(db, "topics", "javascript"), { target: 95 }, { merge: true }).catch(console.error);
+            data.target = 95;
           }
 
           // Auto-sync NodeJS (66 Qs + 24 Labs = 90) and React (75 Qs + 20 Labs = 95)
@@ -100,14 +100,6 @@ export default function DashboardPage() {
 
           topicList.push({ ...data, id: docSnap.id });
         });
-
-        if (topicList.length > 0 && !topicList.some((t) => t.id === "js-array-string-practice")) {
-          const jsPracticeTopic = DEFAULT_TOPICS.find((t) => t.id === "js-array-string-practice");
-          if (jsPracticeTopic) {
-            setDoc(doc(db, "topics", jsPracticeTopic.id), jsPracticeTopic).catch(console.error);
-            topicList.push(jsPracticeTopic);
-          }
-        }
 
         setTopics(topicList.length > 0 ? topicList : DEFAULT_TOPICS);
       },

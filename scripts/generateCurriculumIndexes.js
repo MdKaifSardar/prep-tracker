@@ -147,6 +147,56 @@ function parseStandardQuestions(sub) {
     }
   }
 
+  // Append extra practice sheet as a topic section if configured
+  if (sub.extraSheet) {
+    const extraPath = path.join(ROOT_DIR, sub.extraSheet.file);
+    const extraContent = fs.readFileSync(extraPath, 'utf8');
+    const extraLines = extraContent.split('\n');
+    const extraSectionId = validSections.length + 1;
+    const extraQuestions = [];
+    let nextNum = allQuestions.length + 1;
+
+    for (const raw of extraLines) {
+      const m = raw.trim().match(/^###\s+(\d+)\.\s*(🔴\s*P0|🟠\s*P1|🟡\s*P2|🟢\s*P2)?\s*(\[[A-Z]\])?\s*(.+)$/i);
+      if (m) {
+        const localNum = parseInt(m[1], 10);
+        const priorityRaw = m[2] || '';
+        const priority = priorityRaw.includes('P0') ? 'P0' : priorityRaw.includes('P1') ? 'P1' : 'P2';
+        const qType = m[3] ? m[3].replace(/[\[\]]/g, '') : 'Q';
+        const rawTitle = m[4].trim();
+        const lcMatch = rawTitle.match(/^\[([^\]]+)\]\((https:\/\/leetcode\.com\/problems\/[^)]+)\)/);
+        const cleanTitle = lcMatch ? lcMatch[1].trim() : rawTitle;
+        const leetcodeUrl = lcMatch ? lcMatch[2].trim() : undefined;
+        const itemNum = nextNum++;
+
+        extraQuestions.push({
+          number: itemNum,
+          label: `Drill ${String(localNum).padStart(2, '0')}`,
+          title: cleanTitle,
+          priority,
+          type: qType,
+          leetcodeUrl,
+          sectionId: extraSectionId,
+          githubUrl: `${GITHUB_REPO_BASE}/${sub.extraSheet.file}`,
+        });
+      }
+    }
+
+    if (extraQuestions.length > 0) {
+      const firstD = extraQuestions[0].label;
+      const lastD = extraQuestions[extraQuestions.length - 1].label;
+      validSections.push({
+        id: extraSectionId,
+        name: sub.extraSheet.sectionName,
+        fullName: `${sub.extraSheet.sectionName} (${extraQuestions.length} Drills)`,
+        range: `${firstD} – ${lastD}`,
+        questionCount: extraQuestions.length,
+        questions: extraQuestions,
+      });
+      allQuestions.push(...extraQuestions);
+    }
+  }
+
   return {
     id: sub.id,
     name: sub.name,
@@ -394,8 +444,7 @@ function parseSqlPractice(sub) {
 }
 
 const SUBJECT_CONFIGS = [
-  { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
-  { id: 'js-array-string-practice', name: 'JS Array & String Practice', file: 'javascript/answers/js-array-string-practice.md', parser: parseStandardQuestions, matchH3: true },
+  { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions, extraSheet: { file: 'javascript/answers/js-array-string-practice.md', sectionName: 'JS Array & String Practice' } },
   { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions },
   { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions, labFile: 'nodejs/lab/README.md' },
   { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions, labFile: 'react/lab/README.md' },

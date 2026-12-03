@@ -1,5 +1,4 @@
 import jsIndex from "@/data/indexes/javascript.json";
-import jsPracticeIndex from "@/data/indexes/js-array-string-practice.json";
 import sqlIndex from "@/data/indexes/sql.json";
 import nodejsIndex from "@/data/indexes/nodejs.json";
 import reactIndex from "@/data/indexes/react.json";
@@ -18,7 +17,6 @@ import { SubjectIndex, SubjectSummary, SubjectProgressRecord } from "@/types/cur
 
 const ALL_INDEXES: Record<string, SubjectIndex> = {
   javascript: jsIndex as SubjectIndex,
-  "js-array-string-practice": jsPracticeIndex as SubjectIndex,
   sql: sqlIndex as SubjectIndex,
   nodejs: nodejsIndex as SubjectIndex,
   react: reactIndex as SubjectIndex,
