@@ -33,7 +33,7 @@ function parseStandardQuestions(sub) {
     const line = rawLine.trim();
 
     // Check for Section Header (## ...)
-    if (line.startsWith('## ') && !line.includes('Legend') && !line.includes('Track:') && !line.includes('Revision Modes') && !line.includes('Next Step')) {
+    if (line.startsWith('## ') && !line.includes('Legend') && !line.includes('Track:') && !line.includes('Revision Modes') && !line.includes('Next Step') && !line.includes('Quick JS-vs-C++')) {
       const titleClean = line.replace(/^##\s+/, '').trim();
       currentSection = {
         id: sectionIndex++,
@@ -47,8 +47,11 @@ function parseStandardQuestions(sub) {
       continue;
     }
 
-    // Check for Question Line: e.g. "1. 🔴 P0 [Q] Question title..."
-    const m = line.match(/^(\d+)\.\s*(🔴\s*P0|🟠\s*P1|🟡\s*P2|🟢\s*P2)?\s*(\[[A-Z]\])?\s*(.+)$/i);
+    // Check for Question Line: e.g. "1. 🔴 P0 [Q] Question title..." or (when matchH3) "### 1. 🔴 P0 [Q] ..."
+    const qPattern = sub.matchH3
+      ? /^###\s+(\d+)\.\s*(🔴\s*P0|🟠\s*P1|🟡\s*P2|🟢\s*P2)?\s*(\[[A-Z]\])?\s*(.+)$/i
+      : /^(\d+)\.\s*(🔴\s*P0|🟠\s*P1|🟡\s*P2|🟢\s*P2)?\s*(\[[A-Z]\])?\s*(.+)$/i;
+    const m = line.match(qPattern);
     if (m) {
       const qNum = parseInt(m[1], 10);
       const priorityRaw = m[2] || '';
@@ -345,7 +348,7 @@ function parseSqlPractice(sub) {
 
 const SUBJECT_CONFIGS = [
   { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
-  { id: 'js-array-string-practice', name: 'JS Array & String Practice', file: 'javascript/js-array-string-practice.md', parser: parseStandardQuestions },
+  { id: 'js-array-string-practice', name: 'JS Array & String Practice', file: 'javascript/answers/js-array-string-practice.md', parser: parseStandardQuestions, matchH3: true },
   { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions },
   { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions },
   { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions },
