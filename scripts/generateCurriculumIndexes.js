@@ -100,6 +100,53 @@ function parseStandardQuestions(sub) {
     });
   });
 
+  // Append Hands-On Coding Labs section if configured
+  if (sub.labFile) {
+    const labPath = path.join(ROOT_DIR, sub.labFile);
+    const labContent = fs.readFileSync(labPath, 'utf8');
+    const labLines = labContent.split('\n');
+    const labDirRel = path.posix.dirname(sub.labFile);
+    const labSectionId = validSections.length + 1;
+    const labQuestions = [];
+    let nextNum = allQuestions.length + 1;
+
+    for (const raw of labLines) {
+      const m = raw.trim().match(/^\|\s*\*\*(\d+)\*\*\s*\|\s*\[`([^`]+)`\]\(([^)]+)\)\s*\|\s*([^|]+)\|\s*([^|]+)\|/);
+      if (m) {
+        const drillPad = m[1].trim();
+        const folderName = m[2].trim();
+        const relPath = m[3].trim().replace(/^\.\//, '').replace(/\/$/, '');
+        const targetQs = m[4].trim();
+        const skills = m[5].trim();
+        const itemNum = nextNum++;
+
+        labQuestions.push({
+          number: itemNum,
+          label: `Lab ${drillPad}`,
+          title: `${folderName} — ${skills} (${targetQs})`,
+          priority: 'P0',
+          type: 'LAB',
+          sectionId: labSectionId,
+          githubUrl: `https://github.com/MdKaifSardar/Interview-Prep/tree/main/${labDirRel}/${relPath}`,
+        });
+      }
+    }
+
+    if (labQuestions.length > 0) {
+      const firstL = labQuestions[0].label;
+      const lastL = labQuestions[labQuestions.length - 1].label;
+      validSections.push({
+        id: labSectionId,
+        name: 'Hands-On Coding Labs',
+        fullName: `Hands-On Coding Labs (${labQuestions.length} Drills)`,
+        range: `${firstL} – ${lastL}`,
+        questionCount: labQuestions.length,
+        questions: labQuestions,
+      });
+      allQuestions.push(...labQuestions);
+    }
+  }
+
   return {
     id: sub.id,
     name: sub.name,
@@ -350,8 +397,8 @@ const SUBJECT_CONFIGS = [
   { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
   { id: 'js-array-string-practice', name: 'JS Array & String Practice', file: 'javascript/answers/js-array-string-practice.md', parser: parseStandardQuestions, matchH3: true },
   { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions },
-  { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions },
-  { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions },
+  { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions, labFile: 'nodejs/lab/README.md' },
+  { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions, labFile: 'react/lab/README.md' },
   { id: 'mongodb', name: 'MongoDB', file: 'mongodb/mongodb-interview-questions.md', parser: parseStandardQuestions },
   { id: 'dbms', name: 'DBMS Architecture', file: 'dbms/dbms-interview-questions.md', parser: parseStandardQuestions },
   { id: 'typescript', name: 'TypeScript', file: 'typescript/typescript-interview-questions.md', parser: parseStandardQuestions },

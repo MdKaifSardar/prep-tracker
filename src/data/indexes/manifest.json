@@ -27,17 +27,17 @@
     "id": "nodejs",
     "name": "Node.js & Express.js",
     "category": "interview_qa",
-    "totalQuestions": 66,
-    "sectionCount": 14,
-    "fileSizeKb": "32.1"
+    "totalQuestions": 90,
+    "sectionCount": 15,
+    "fileSizeKb": "41.5"
   },
   {
     "id": "react",
     "name": "React & Next.js",
     "category": "interview_qa",
-    "totalQuestions": 75,
-    "sectionCount": 10,
-    "fileSizeKb": "34.2"
+    "totalQuestions": 95,
+    "sectionCount": 11,
+    "fileSizeKb": "42.3"
   },
   {
     "id": "mongodb",

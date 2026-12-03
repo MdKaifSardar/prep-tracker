@@ -2,7 +2,7 @@
   "id": "react",
   "name": "React & Next.js",
   "category": "interview_qa",
-  "totalQuestions": 75,
+  "totalQuestions": 95,
   "githubFilePath": "react/react-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/react/react-interview-questions.md",
   "sections": [
@@ -693,6 +693,195 @@
           "type": "D",
           "sectionId": 10,
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/react/react-interview-questions.md#75-what-is-micro-frontend-architecture-module-federation-and"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Hands-On Coding Labs",
+      "fullName": "Hands-On Coding Labs (20 Drills)",
+      "range": "Lab 01 – Lab 20",
+      "questionCount": 20,
+      "questions": [
+        {
+          "number": 76,
+          "label": "Lab 01",
+          "title": "01_functional_state_updates — Functional State Updates (`setCount(prev => prev + 1)`) & Batching (Q10, Q11)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/01_functional_state_updates"
+        },
+        {
+          "number": 77,
+          "label": "Lab 02",
+          "title": "02_derived_state_elimination — Eliminating redundant `useState` / `useEffect` derived state anti-patterns (Q14)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/02_derived_state_elimination"
+        },
+        {
+          "number": 78,
+          "label": "Lab 03",
+          "title": "03_controlled_vs_uncontrolled — Controlled inputs with state vs Uncontrolled inputs with `useRef` (Q15)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/03_controlled_vs_uncontrolled"
+        },
+        {
+          "number": 79,
+          "label": "Lab 04",
+          "title": "04_effect_cleanup_leak — Effect subscription cleanup & memory leak prevention on unmount (Q18, Q19)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/04_effect_cleanup_leak"
+        },
+        {
+          "number": 80,
+          "label": "Lab 05",
+          "title": "05_stale_closure_fix — Fixing the Stale Closure bug in `setInterval` / `useEffect` (Q20)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/05_stale_closure_fix"
+        },
+        {
+          "number": 81,
+          "label": "Lab 06",
+          "title": "06_use_ref_timer_prev — Mutable `useRef` stopwatch interval & custom `usePrevious` hook (Q21, Q22)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/06_use_ref_timer_prev"
+        },
+        {
+          "number": 82,
+          "label": "Lab 07",
+          "title": "07_theme_context — Theme Context Provider (`light`/`dark`) with `localStorage` persistence (Q23, Q68)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/07_theme_context"
+        },
+        {
+          "number": 83,
+          "label": "Lab 08",
+          "title": "08_use_memo_callback — `useMemo` & `useCallback` referential equality with `React.memo` (Q25, Q26)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/08_use_memo_callback"
+        },
+        {
+          "number": 84,
+          "label": "Lab 09",
+          "title": "09_use_debounce — Custom Hook: `useDebounce(value, delay)` with timer cleanup (Q28, Q62)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/09_use_debounce"
+        },
+        {
+          "number": 85,
+          "label": "Lab 10",
+          "title": "10_use_local_storage — Custom Hook: `useLocalStorage(key, initialValue)` with serialization (Q28, Q63)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/10_use_local_storage"
+        },
+        {
+          "number": 86,
+          "label": "Lab 11",
+          "title": "11_key_index_anti_pattern — Fixing list item state corruption caused by `key={index}` (Q32, Q33)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/11_key_index_anti_pattern"
+        },
+        {
+          "number": 87,
+          "label": "Lab 12",
+          "title": "12_composition_vs_memo — Component Composition (`children` prop) vs `React.memo` optimization (Q34)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/12_composition_vs_memo"
+        },
+        {
+          "number": 88,
+          "label": "Lab 13",
+          "title": "13_use_fetch_abort — Custom Hook: `useFetch(url)` with `AbortController` cancellation (Q39, Q43)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/13_use_fetch_abort"
+        },
+        {
+          "number": 89,
+          "label": "Lab 14",
+          "title": "14_protected_route — Client-side `<ProtectedRoute>` auth guard component (Q47)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/14_protected_route"
+        },
+        {
+          "number": 90,
+          "label": "Lab 15",
+          "title": "15_api_timeout_retry — Frontend `fetchWithRetry` with timeout abort and exponential backoff (Q49)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/15_api_timeout_retry"
+        },
+        {
+          "number": 91,
+          "label": "Lab 16",
+          "title": "16_dynamic_form_validation — Zero-dependency form validation with field errors & submit guards (Q50, Q65)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/16_dynamic_form_validation"
+        },
+        {
+          "number": 92,
+          "label": "Lab 17",
+          "title": "17_autocomplete_typeahead — Accessible dynamic Search Autocomplete / Typeahead dropdown (Q64)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/17_autocomplete_typeahead"
+        },
+        {
+          "number": 93,
+          "label": "Lab 18",
+          "title": "18_modal_portal — Accessible Modal Dialog using `createPortal` with backdrop and ESC key (Q66)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/18_modal_portal"
+        },
+        {
+          "number": 94,
+          "label": "Lab 19",
+          "title": "19_infinite_scroll_list — Infinite scroll data list using `IntersectionObserver` sentinel (Q67)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/19_infinite_scroll_list"
+        },
+        {
+          "number": 95,
+          "label": "Lab 20",
+          "title": "20_imperative_handle_ref — Exposing imperative methods with `forwardRef` + `useImperativeHandle` (Q74)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 11,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/react/lab/src/exercises/20_imperative_handle_ref"
         }
       ]
     }
