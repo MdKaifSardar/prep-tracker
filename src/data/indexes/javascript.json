@@ -2,7 +2,7 @@
   "id": "javascript",
   "name": "JavaScript",
   "category": "interview_qa",
-  "totalQuestions": 86,
+  "totalQuestions": 73,
   "githubFilePath": "javascript/javascript-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md",
   "sections": [
@@ -663,187 +663,74 @@
     },
     {
       "id": 16,
-      "name": "DSA in JavaScript",
-      "fullName": "DSA in JavaScript",
-      "range": "#66 – #78",
-      "questionCount": 13,
-      "questions": [
-        {
-          "number": 66,
-          "title": "What are the time complexities of common JavaScript built-ins (push/pop vs shift/unshift, includes/indexOf, Map/Set lookups, sort, string concatenation), and why do they matter when solving problems?",
-          "priority": "P0",
-          "type": "P",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#66-what-are-the-time-complexities-of-common-javascript-built-in"
-        },
-        {
-          "number": 67,
-          "title": "[LeetCode 1: Two Sum](https://leetcode.com/problems/two-sum/) — Find two indices whose values sum to target using a hash map lookup vs brute-force nested loops.",
-          "priority": "P0",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#67-leetcode-1-two-sumhttpsleetcodecomproblemstwo-sum"
-        },
-        {
-          "number": 68,
-          "title": "[LeetCode 242: Valid Anagram](https://leetcode.com/problems/valid-anagram/) — Check whether two strings are anagrams using a 26-element frequency array vs string sorting.",
-          "priority": "P0",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#68-leetcode-242-valid-anagramhttpsleetcodecomproblems"
-        },
-        {
-          "number": 69,
-          "title": "[LeetCode 49: Group Anagrams](https://leetcode.com/problems/group-anagrams/) — Group an array of strings into anagram clusters using sorted string keys vs frequency string hashing in a Map.",
-          "priority": "P0",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#69-leetcode-49-group-anagramshttpsleetcodecomproblems"
-        },
-        {
-          "number": 70,
-          "title": "[LeetCode 387: First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) — Find the index of the first non-repeating character using two-pass counting vs quadratic scanning.",
-          "priority": "P0",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#70-leetcode-387-first-unique-character-in-a-stringhttpsl"
-        },
-        {
-          "number": 71,
-          "title": "[LeetCode 349: Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) — Find the intersection of two arrays returning unique elements using a Set vs linear includes scan.",
-          "priority": "P1",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#71-leetcode-349-intersection-of-two-arrayshttpsleetcode"
-        },
-        {
-          "number": 72,
-          "title": "[LeetCode 125: Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) — Check whether a string is a palindrome with two pointers and in-place ASCII character skips vs built-in reverse string allocations.",
-          "priority": "P0",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#72-leetcode-125-valid-palindromehttpsleetcodecomproble"
-        },
-        {
-          "number": 73,
-          "title": "[LeetCode 151: Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) — Reverse words in a string, trim whitespace, and reduce multiple spaces to a single space.",
-          "priority": "P1",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#73-leetcode-151-reverse-words-in-a-stringhttpsleetcodec"
-        },
-        {
-          "number": 74,
-          "title": "[LeetCode 283: Move Zeroes](https://leetcode.com/problems/move-zeroes/) — Move all zeros to the end of an array in place while preserving order using read/write pointers vs extra array buffers.",
-          "priority": "P1",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#74-leetcode-283-move-zeroeshttpsleetcodecomproblemsmo"
-        },
-        {
-          "number": 75,
-          "title": "[LeetCode 88: Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) — Merge two sorted arrays into nums1 in-place from back to front using 3 pointers vs array copy and sort.",
-          "priority": "P1",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#75-leetcode-88-merge-sorted-arrayhttpsleetcodecomprobl"
-        },
-        {
-          "number": 76,
-          "title": "[LeetCode 3: Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Find the longest substring without repeating characters using dynamic sliding window with Map index jumping vs brute-force substring scanning.",
-          "priority": "P0",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#76-leetcode-3-longest-substring-without-repeating-characters"
-        },
-        {
-          "number": 77,
-          "title": "[LeetCode 20: Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) — Check whether a string of brackets is valid using a LIFO array stack vs quadratic string replacement.",
-          "priority": "P1",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#77-leetcode-20-valid-parentheseshttpsleetcodecomproble"
-        },
-        {
-          "number": 78,
-          "title": "[LeetCode 232: Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) — Implement a FIFO queue using two LIFO array stacks with amortized O(1) operations.",
-          "priority": "P1",
-          "type": "Q",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#78-leetcode-232-implement-queue-using-stackshttpsleetcod"
-        }
-      ]
-    },
-    {
-      "id": 17,
       "name": "Practical JS Modules & Web Coding",
       "fullName": "Practical JS Modules & Web Coding",
-      "range": "#79 – #86",
+      "range": "#66 – #73",
       "questionCount": 8,
       "questions": [
         {
-          "number": 79,
+          "number": 66,
           "title": "Implement deep array flattening (`flatten(arr, depth = Infinity)`) from scratch without `Array.prototype.flat()`.",
           "priority": "P0",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#79-implement-deep-array-flattening-flattenarr-depth-infin"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#66-implement-deep-array-flattening-flattenarr-depth-infin"
         },
         {
-          "number": 80,
+          "number": 67,
           "title": "Shape API response arrays: implement `groupBy(arr, key)` and `dedupeById(arr)` using `reduce()` and `Map`.",
           "priority": "P0",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#80-shape-api-response-arrays-implement-groupbyarr-key-and"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#67-shape-api-response-arrays-implement-groupbyarr-key-and"
         },
         {
-          "number": 81,
+          "number": 68,
           "title": "Convert a flat array of relational records (`{ id, parentId }`) into a nested tree structure (`buildTree(items)`).",
           "priority": "P1",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#81-convert-a-flat-array-of-relational-records-id-parentid"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#68-convert-a-flat-array-of-relational-records-id-parentid"
         },
         {
-          "number": 82,
+          "number": 69,
           "title": "Implement `deepEqual(a, b)` and safe nested object path lookup `get(obj, path, defaultValue)`.",
           "priority": "P1",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#82-implement-deepequala-b-and-safe-nested-object-path-look"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#69-implement-deepequala-b-and-safe-nested-object-path-look"
         },
         {
-          "number": 83,
+          "number": 70,
           "title": "Implement an async `retryWithBackoff(fn, retries, delayMs)` helper (with `sleep(ms)`).",
           "priority": "P0",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#83-implement-an-async-retrywithbackofffn-retries-delayms"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#70-implement-an-async-retrywithbackofffn-retries-delayms"
         },
         {
-          "number": 84,
+          "number": 71,
           "title": "Implement an async concurrency limiter (`runWithConcurrencyLimit(tasks, limit)`) to execute N tasks with at most K running in parallel.",
           "priority": "P0",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#84-implement-an-async-concurrency-limiter-runwithconcurrencyl"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#71-implement-an-async-concurrency-limiter-runwithconcurrencyl"
         },
         {
-          "number": 85,
+          "number": 72,
           "title": "Implement `curry(fn)` (supporting partial application across multiple calls) and `Function.prototype.myBind()`.",
           "priority": "P1",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#85-implement-curryfn-supporting-partial-application-across"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#72-implement-curryfn-supporting-partial-application-across"
         },
         {
-          "number": 86,
+          "number": 73,
           "title": "Build a stale-request-safe search fetcher using `AbortController` and a `localStorage`/memory TTL wrapper (`createTtlStorage()`).",
           "priority": "P0",
           "type": "Q",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#86-build-a-stale-request-safe-search-fetcher-using-abortcontro"
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#73-build-a-stale-request-safe-search-fetcher-using-abortcontro"
         }
       ]
     }

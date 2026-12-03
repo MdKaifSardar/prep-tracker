@@ -345,6 +345,7 @@ function parseSqlPractice(sub) {
 
 const SUBJECT_CONFIGS = [
   { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
+  { id: 'js-array-string-practice', name: 'JS Array & String Practice', file: 'javascript/js-array-string-practice.md', parser: parseStandardQuestions },
   { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions },
   { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions },
   { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions },

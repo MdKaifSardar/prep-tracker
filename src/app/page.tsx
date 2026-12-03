@@ -82,8 +82,23 @@ export default function DashboardPage() {
             data.target = 70;
           }
 
+          // Auto-sync JavaScript target to 73 after splitting out JS Array & String Practice
+          if (docSnap.id === "javascript" && data.target !== 73) {
+            setDoc(doc(db, "topics", "javascript"), { target: 73 }, { merge: true }).catch(console.error);
+            data.target = 73;
+          }
+
           topicList.push({ ...data, id: docSnap.id });
         });
+
+        if (topicList.length > 0 && !topicList.some((t) => t.id === "js-array-string-practice")) {
+          const jsPracticeTopic = DEFAULT_TOPICS.find((t) => t.id === "js-array-string-practice");
+          if (jsPracticeTopic) {
+            setDoc(doc(db, "topics", jsPracticeTopic.id), jsPracticeTopic).catch(console.error);
+            topicList.push(jsPracticeTopic);
+          }
+        }
+
         setTopics(topicList.length > 0 ? topicList : DEFAULT_TOPICS);
       },
       (error) => {

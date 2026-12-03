@@ -3,9 +3,17 @@
     "id": "javascript",
     "name": "JavaScript",
     "category": "interview_qa",
-    "totalQuestions": 86,
-    "sectionCount": 17,
-    "fileSizeKb": "41.7"
+    "totalQuestions": 73,
+    "sectionCount": 16,
+    "fileSizeKb": "34.8"
+  },
+  {
+    "id": "js-array-string-practice",
+    "name": "JS Array & String Practice",
+    "category": "interview_qa",
+    "totalQuestions": 22,
+    "sectionCount": 4,
+    "fileSizeKb": "12.1"
   },
   {
     "id": "sql",
