@@ -27,6 +27,7 @@ function parseJavaScript() {
     { id: '7', file: '07-output-and-debugging-questions.md', name: '7. Output & Debugging Questions', range: '#52 – #58', start: 52, end: 58 },
     { id: '8', file: '08-coding-challenges-and-polyfills.md', name: '8. Coding Challenges (High-Yield Polyfills & Utilities)', range: '#59 – #65', start: 59, end: 65 },
     { id: '9', file: '09-dsa-in-javascript.md', name: '9. DSA in JavaScript', range: '#66 – #78', start: 66, end: 78 },
+    { id: '10', file: '10-practical-js-modules-and-web-coding.md', name: '10. Practical JS Modules & Web Coding', range: '#79 – #86', start: 79, end: 86 },
   ];
 
   // Extract full answer metadata (TLDR, Explanation, Code Blocks, Gotchas, LeetCode link)

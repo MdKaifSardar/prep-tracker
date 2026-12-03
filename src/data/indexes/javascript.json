@@ -2,7 +2,7 @@
   "id": "javascript",
   "name": "JavaScript",
   "category": "interview_qa",
-  "totalQuestions": 78,
+  "totalQuestions": 86,
   "githubFilePath": "javascript/javascript-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md",
   "sections": [
@@ -771,6 +771,79 @@
           "type": "Q",
           "sectionId": 16,
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#78-leetcode-232-implement-queue-using-stackshttpsleetcod"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Practical JS Modules & Web Coding",
+      "fullName": "Practical JS Modules & Web Coding",
+      "range": "#79 – #86",
+      "questionCount": 8,
+      "questions": [
+        {
+          "number": 79,
+          "title": "Implement deep array flattening (`flatten(arr, depth = Infinity)`) from scratch without `Array.prototype.flat()`.",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#79-implement-deep-array-flattening-flattenarr-depth-infin"
+        },
+        {
+          "number": 80,
+          "title": "Shape API response arrays: implement `groupBy(arr, key)` and `dedupeById(arr)` using `reduce()` and `Map`.",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#80-shape-api-response-arrays-implement-groupbyarr-key-and"
+        },
+        {
+          "number": 81,
+          "title": "Convert a flat array of relational records (`{ id, parentId }`) into a nested tree structure (`buildTree(items)`).",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#81-convert-a-flat-array-of-relational-records-id-parentid"
+        },
+        {
+          "number": 82,
+          "title": "Implement `deepEqual(a, b)` and safe nested object path lookup `get(obj, path, defaultValue)`.",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#82-implement-deepequala-b-and-safe-nested-object-path-look"
+        },
+        {
+          "number": 83,
+          "title": "Implement an async `retryWithBackoff(fn, retries, delayMs)` helper (with `sleep(ms)`).",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#83-implement-an-async-retrywithbackofffn-retries-delayms"
+        },
+        {
+          "number": 84,
+          "title": "Implement an async concurrency limiter (`runWithConcurrencyLimit(tasks, limit)`) to execute N tasks with at most K running in parallel.",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#84-implement-an-async-concurrency-limiter-runwithconcurrencyl"
+        },
+        {
+          "number": 85,
+          "title": "Implement `curry(fn)` (supporting partial application across multiple calls) and `Function.prototype.myBind()`.",
+          "priority": "P1",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#85-implement-curryfn-supporting-partial-application-across"
+        },
+        {
+          "number": 86,
+          "title": "Build a stale-request-safe search fetcher using `AbortController` and a `localStorage`/memory TTL wrapper (`createTtlStorage()`).",
+          "priority": "P0",
+          "type": "Q",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#86-build-a-stale-request-safe-search-fetcher-using-abortcontro"
         }
       ]
     }
