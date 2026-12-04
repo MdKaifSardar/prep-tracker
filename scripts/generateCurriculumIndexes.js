@@ -100,50 +100,76 @@ function parseStandardQuestions(sub) {
     });
   });
 
-  // Append Hands-On Coding Labs section if configured
+  // Append Hands-On Coding Labs section(s) if configured
   if (sub.labFile) {
     const labPath = path.join(ROOT_DIR, sub.labFile);
     const labContent = fs.readFileSync(labPath, 'utf8');
     const labLines = labContent.split('\n');
     const labDirRel = path.posix.dirname(sub.labFile);
-    const labSectionId = validSections.length + 1;
-    const labQuestions = [];
-    let nextNum = allQuestions.length + 1;
+    const baseNum = allQuestions.length;
+
+    const labGroups = [];
+    let currentGroup = {
+      name: 'Hands-On Coding Labs',
+      questions: [],
+    };
 
     for (const raw of labLines) {
-      const m = raw.trim().match(/^\|\s*\*\*(\d+)\*\*\s*\|\s*\[`([^`]+)`\]\(([^)]+)\)\s*\|\s*([^|]+)\|\s*([^|]+)\|/);
+      const trimmed = raw.trim();
+      const secMatch = trimmed.match(/^###\s+\d+\.\s+([^(]+)/);
+      if (secMatch) {
+        if (currentGroup.questions.length > 0) {
+          labGroups.push(currentGroup);
+        }
+        currentGroup = {
+          name: `Lab · ${secMatch[1].trim()}`,
+          questions: [],
+        };
+        continue;
+      }
+
+      const m = trimmed.match(/^\|\s*\*\*(\d+)\*\*\s*\|\s*\[`([^`]+)`\]\(([^)]+)\)\s*\|\s*([^|]+)\|\s*([^|]+)\|/);
       if (m) {
         const drillPad = m[1].trim();
+        const drillNum = parseInt(drillPad, 10);
         const folderName = m[2].trim();
         const relPath = m[3].trim().replace(/^\.\//, '').replace(/\/$/, '');
         const targetQs = m[4].trim();
         const skills = m[5].trim();
-        const itemNum = nextNum++;
+        // Keep stable numeric IDs based on drill number (66 + drillNum)
+        const itemNum = baseNum + drillNum;
 
-        labQuestions.push({
+        currentGroup.questions.push({
           number: itemNum,
           label: `Lab ${drillPad}`,
           title: `${folderName} — ${skills} (${targetQs})`,
           priority: 'P0',
           type: 'LAB',
-          sectionId: labSectionId,
+          sectionId: 0,
           githubUrl: `https://github.com/MdKaifSardar/Interview-Prep/tree/main/${labDirRel}/${relPath}`,
         });
       }
     }
 
-    if (labQuestions.length > 0) {
-      const firstL = labQuestions[0].label;
-      const lastL = labQuestions[labQuestions.length - 1].label;
+    if (currentGroup.questions.length > 0) {
+      labGroups.push(currentGroup);
+    }
+
+    for (const grp of labGroups) {
+      const labSectionId = validSections.length + 1;
+      grp.questions.forEach((q) => {
+        q.sectionId = labSectionId;
+      });
+      const labels = grp.questions.map((q) => q.label);
       validSections.push({
         id: labSectionId,
-        name: 'Hands-On Coding Labs',
-        fullName: `Hands-On Coding Labs (${labQuestions.length} Drills)`,
-        range: `${firstL} – ${lastL}`,
-        questionCount: labQuestions.length,
-        questions: labQuestions,
+        name: grp.name,
+        fullName: `${grp.name} (${grp.questions.length} Drills)`,
+        range: `${labels[0]} – ${labels[labels.length - 1]}`,
+        questionCount: grp.questions.length,
+        questions: grp.questions,
       });
-      allQuestions.push(...labQuestions);
+      allQuestions.push(...grp.questions);
     }
   }
 
