@@ -674,7 +674,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_event_loop_order"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/01_event_loop_order"
         },
         {
           "number": 68,
@@ -683,7 +683,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_event_loop_starvation"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/02_event_loop_starvation"
         },
         {
           "number": 69,
@@ -692,7 +692,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_custom_event_emitter"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/03_custom_event_emitter"
         },
         {
           "number": 70,
@@ -701,7 +701,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/04_stream_pipeline"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/04_stream_pipeline"
         },
         {
           "number": 72,
@@ -710,7 +710,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/06_promisify_from_scratch"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/06_promisify_from_scratch"
         },
         {
           "number": 74,
@@ -719,7 +719,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/08_fix_headers_sent"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/08_fix_headers_sent"
         },
         {
           "number": 83,
@@ -728,7 +728,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/17_fix_hanging_middleware"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/17_fix_hanging_middleware"
         }
       ]
     },
@@ -746,7 +746,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/07_route_and_params"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/07_route_and_params"
         },
         {
           "number": 75,
@@ -755,7 +755,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/09_middleware_chain"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/09_middleware_chain"
         },
         {
           "number": 76,
@@ -764,7 +764,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/10_centralized_error_handler"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/10_centralized_error_handler"
         },
         {
           "number": 77,
@@ -773,7 +773,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/11_input_validation_zod"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/11_input_validation_zod"
         },
         {
           "number": 78,
@@ -782,7 +782,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/12_password_hashing"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/12_password_hashing"
         },
         {
           "number": 79,
@@ -791,7 +791,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/13_jwt_auth_guard"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/13_jwt_auth_guard"
         },
         {
           "number": 80,
@@ -800,7 +800,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/14_rbac_middleware"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/14_rbac_middleware"
         },
         {
           "number": 81,
@@ -809,7 +809,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/15_cors_handler"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/15_cors_handler"
         },
         {
           "number": 82,
@@ -818,7 +818,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/16_supertest_api"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/16_supertest_api"
         },
         {
           "number": 84,
@@ -827,7 +827,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/18_crud_rest_api"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/18_crud_rest_api"
         },
         {
           "number": 85,
@@ -836,7 +836,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/19_request_logger"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/19_request_logger"
         },
         {
           "number": 86,
@@ -845,7 +845,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/20_app_error_hierarchy"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/20_app_error_hierarchy"
         },
         {
           "number": 88,
@@ -854,7 +854,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/22_async_handler_wrapper"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/22_async_handler_wrapper"
         }
       ]
     },
@@ -872,7 +872,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/05_graceful_shutdown"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/05_graceful_shutdown"
         },
         {
           "number": 87,
@@ -881,7 +881,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/21_in_memory_rate_limiter"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/21_in_memory_rate_limiter"
         },
         {
           "number": 89,
@@ -890,7 +890,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/23_csv_line_stream"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/23_csv_line_stream"
         },
         {
           "number": 90,
@@ -899,7 +899,7 @@
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/24_in_memory_ttl_cache"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/24_in_memory_ttl_cache"
         }
       ]
     }
