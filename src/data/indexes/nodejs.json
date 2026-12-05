@@ -664,7 +664,7 @@
       "id": 15,
       "name": "Lab · Daily Node.js Core Fundamentals",
       "fullName": "Lab · Daily Node.js Core Fundamentals (7 Drills)",
-      "range": "Lab 01 – Lab 17",
+      "range": "Lab 01 – Lab 07",
       "questionCount": 7,
       "questions": [
         {
@@ -704,31 +704,31 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/04_stream_pipeline"
         },
         {
+          "number": 71,
+          "label": "Lab 05",
+          "title": "05_promisify_from_scratch — Converting error-first callbacks to native Promises (Q25, Q65)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 15,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/05_promisify_from_scratch"
+        },
+        {
           "number": 72,
           "label": "Lab 06",
-          "title": "06_promisify_from_scratch — Converting error-first callbacks to native Promises (Q25, Q65)",
+          "title": "06_fix_headers_sent — Debugging dual `res.json()` and `ERR_HTTP_HEADERS_SENT` (Q31)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/06_promisify_from_scratch"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/06_fix_headers_sent"
         },
         {
-          "number": 74,
-          "label": "Lab 08",
-          "title": "08_fix_headers_sent — Debugging dual `res.json()` and `ERR_HTTP_HEADERS_SENT` (Q31)",
+          "number": 73,
+          "label": "Lab 07",
+          "title": "07_fix_hanging_middleware — Debugging middleware that forgot `next()` or failed on error (Q33)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/08_fix_headers_sent"
-        },
-        {
-          "number": 83,
-          "label": "Lab 17",
-          "title": "17_fix_hanging_middleware — Debugging middleware that forgot `next()` or failed on error (Q33)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 15,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/17_fix_hanging_middleware"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/07_fix_hanging_middleware"
         }
       ]
     },
@@ -736,17 +736,17 @@
       "id": 16,
       "name": "Lab · Express APIs, Auth & Production Middleware",
       "fullName": "Lab · Express APIs, Auth & Production Middleware (13 Drills)",
-      "range": "Lab 07 – Lab 22",
+      "range": "Lab 08 – Lab 20",
       "questionCount": 13,
       "questions": [
         {
-          "number": 73,
-          "label": "Lab 07",
-          "title": "07_route_and_params — Express route params (`:id`), query strings, and 400/404 handling (Q29, Q30)",
+          "number": 74,
+          "label": "Lab 08",
+          "title": "08_route_and_params — Express route params (`:id`), query strings, and 400/404 handling (Q29, Q30)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/07_route_and_params"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/08_route_and_params"
         },
         {
           "number": 75,
@@ -821,40 +821,40 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/16_supertest_api"
         },
         {
-          "number": 84,
-          "label": "Lab 18",
-          "title": "18_crud_rest_api — Full in-memory CRUD REST API (GET, POST, PUT, DELETE) (Q58)",
+          "number": 83,
+          "label": "Lab 17",
+          "title": "17_crud_rest_api — Full in-memory CRUD REST API (GET, POST, PUT, DELETE) (Q58)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/18_crud_rest_api"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/17_crud_rest_api"
+        },
+        {
+          "number": 84,
+          "label": "Lab 18",
+          "title": "18_request_logger — Method, URL, status code, and latency logger (`res.on('finish')`) (Q59)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/18_request_logger"
         },
         {
           "number": 85,
           "label": "Lab 19",
-          "title": "19_request_logger — Method, URL, status code, and latency logger (`res.on('finish')`) (Q59)",
+          "title": "19_app_error_hierarchy — Extensible `AppError` class hierarchy with HTTP status codes (Q61)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/19_request_logger"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/19_app_error_hierarchy"
         },
         {
           "number": 86,
           "label": "Lab 20",
-          "title": "20_app_error_hierarchy — Extensible `AppError` class hierarchy with HTTP status codes (Q61)",
+          "title": "20_async_handler_wrapper — Express 4 `asyncHandler` wrapper catching promise rejections (Q63)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/20_app_error_hierarchy"
-        },
-        {
-          "number": 88,
-          "label": "Lab 22",
-          "title": "22_async_handler_wrapper — Express 4 `asyncHandler` wrapper catching promise rejections (Q63)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/22_async_handler_wrapper"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/20_async_handler_wrapper"
         }
       ]
     },
@@ -862,26 +862,26 @@
       "id": 17,
       "name": "Lab · Product-Startup Systems, Caching & Scale",
       "fullName": "Lab · Product-Startup Systems, Caching & Scale (4 Drills)",
-      "range": "Lab 05 – Lab 24",
+      "range": "Lab 21 – Lab 24",
       "questionCount": 4,
       "questions": [
         {
-          "number": 71,
-          "label": "Lab 05",
-          "title": "05_graceful_shutdown — Server connection draining on `SIGINT`/`SIGTERM` (Q24)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/05_graceful_shutdown"
-        },
-        {
           "number": 87,
           "label": "Lab 21",
-          "title": "21_in_memory_rate_limiter — Fixed-window IP request throttling returning 429 + `Retry-After` (Q62)",
+          "title": "21_graceful_shutdown — Server connection draining on `SIGINT`/`SIGTERM` (Q24)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/21_in_memory_rate_limiter"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/21_graceful_shutdown"
+        },
+        {
+          "number": 88,
+          "label": "Lab 22",
+          "title": "22_in_memory_rate_limiter — Fixed-window IP request throttling returning 429 + `Retry-After` (Q62)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/22_in_memory_rate_limiter"
         },
         {
           "number": 89,
