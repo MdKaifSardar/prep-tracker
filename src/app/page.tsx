@@ -88,10 +88,10 @@ export default function DashboardPage() {
             data.target = 95;
           }
 
-          // Auto-sync NodeJS (66 Qs + 24 Labs = 90) and React (75 Qs + 20 Labs = 95)
-          if (docSnap.id === "nodejs" && data.target < 90) {
-            setDoc(doc(db, "topics", "nodejs"), { target: 90 }, { merge: true }).catch(console.error);
-            data.target = 90;
+          // Auto-sync NodeJS (66 Qs + 31 Labs = 97) and React (75 Qs + 20 Labs = 95)
+          if (docSnap.id === "nodejs" && data.target < 97) {
+            setDoc(doc(db, "topics", "nodejs"), { target: 97 }, { merge: true }).catch(console.error);
+            data.target = 97;
           }
           if (docSnap.id === "react" && data.target < 95) {
             setDoc(doc(db, "topics", "react"), { target: 95 }, { merge: true }).catch(console.error);

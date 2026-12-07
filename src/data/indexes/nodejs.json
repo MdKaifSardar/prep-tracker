@@ -2,7 +2,7 @@
   "id": "nodejs",
   "name": "Node.js & Express.js",
   "category": "interview_qa",
-  "totalQuestions": 90,
+  "totalQuestions": 97,
   "githubFilePath": "nodejs/nodejs-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/nodejs/nodejs-interview-questions.md",
   "sections": [
@@ -663,9 +663,9 @@
     {
       "id": 15,
       "name": "Lab · Daily Node.js Core Fundamentals",
-      "fullName": "Lab · Daily Node.js Core Fundamentals (7 Drills)",
-      "range": "Lab 01 – Lab 07",
-      "questionCount": 7,
+      "fullName": "Lab · Daily Node.js Core Fundamentals (9 Drills)",
+      "range": "Lab 01 – Lab 09",
+      "questionCount": 9,
       "questions": [
         {
           "number": 67,
@@ -729,6 +729,24 @@
           "type": "LAB",
           "sectionId": 15,
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/07_fix_hanging_middleware"
+        },
+        {
+          "number": 74,
+          "label": "Lab 08",
+          "title": "08_http_raw_json_server — Raw `node:http` JSON server, `Buffer.concat` UTF-8 reading, `413`/`400` guards (Q18, Q19)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 15,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/08_http_raw_json_server"
+        },
+        {
+          "number": 75,
+          "label": "Lab 09",
+          "title": "09_fs_path_safe_walk — Recursive `fs/promises` traversal and `path.resolve` traversal protection (Q15, Q16)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 15,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/01_core_fundamentals/09_fs_path_safe_walk"
         }
       ]
     },
@@ -736,170 +754,215 @@
       "id": 16,
       "name": "Lab · Express APIs, Auth & Production Middleware",
       "fullName": "Lab · Express APIs, Auth & Production Middleware (13 Drills)",
-      "range": "Lab 08 – Lab 20",
+      "range": "Lab 10 – Lab 22",
       "questionCount": 13,
       "questions": [
         {
-          "number": 74,
-          "label": "Lab 08",
-          "title": "08_route_and_params — Express route params (`:id`), query strings, and 400/404 handling (Q29, Q30)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/08_route_and_params"
-        },
-        {
-          "number": 75,
-          "label": "Lab 09",
-          "title": "09_middleware_chain — Request ID injection (`req.id`) & response duration tracking (Q33, Q34)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/09_middleware_chain"
-        },
-        {
           "number": 76,
           "label": "Lab 10",
-          "title": "10_centralized_error_handler — 4-argument Express error middleware handling production edge cases (Q35, Q61)",
+          "title": "10_route_and_params — Express route params (`:id`), query strings, and 400/404 handling (Q29, Q30)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/10_centralized_error_handler"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/10_route_and_params"
         },
         {
           "number": 77,
           "label": "Lab 11",
-          "title": "11_input_validation_zod — Schema-based payload validation with Zod returning 422 (Q44)",
+          "title": "11_middleware_chain — Request ID injection (`req.id`) & response duration tracking (Q33, Q34)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/11_input_validation_zod"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/11_middleware_chain"
         },
         {
           "number": 78,
           "label": "Lab 12",
-          "title": "12_password_hashing — Secure password hashing & salting with `bcryptjs` (Q45)",
+          "title": "12_centralized_error_handler — 4-argument Express error middleware handling production edge cases (Q35, Q61)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/12_password_hashing"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/12_centralized_error_handler"
         },
         {
           "number": 79,
           "label": "Lab 13",
-          "title": "13_jwt_auth_guard — JWT Bearer token authentication middleware & 401/403 status (Q46, Q60)",
+          "title": "13_input_validation_zod — Schema-based payload validation with Zod returning 422 (Q44)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/13_jwt_auth_guard"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/13_input_validation_zod"
         },
         {
           "number": 80,
           "label": "Lab 14",
-          "title": "14_rbac_middleware — Role-based authorization middleware guard (`requireRoles`) (Q48)",
+          "title": "14_password_hashing — Secure password hashing & salting with `bcryptjs` (Q45)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/14_rbac_middleware"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/14_password_hashing"
         },
         {
           "number": 81,
           "label": "Lab 15",
-          "title": "15_cors_handler — Custom zero-dependency CORS header & preflight `OPTIONS` handler (Q49)",
+          "title": "15_jwt_auth_guard — JWT Bearer token authentication middleware & 401/403 status (Q46, Q60)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/15_cors_handler"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/15_jwt_auth_guard"
         },
         {
           "number": 82,
           "label": "Lab 16",
-          "title": "16_supertest_api — Headless Express integration testing using `supertest` (Q57)",
+          "title": "16_rbac_middleware — Role-based authorization middleware guard (`requireRoles`) (Q48)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/16_supertest_api"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/16_rbac_middleware"
         },
         {
           "number": 83,
           "label": "Lab 17",
-          "title": "17_crud_rest_api — Full in-memory CRUD REST API (GET, POST, PUT, DELETE) (Q58)",
+          "title": "17_cors_handler — Custom zero-dependency CORS header & preflight `OPTIONS` handler (Q49)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/17_crud_rest_api"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/17_cors_handler"
         },
         {
           "number": 84,
           "label": "Lab 18",
-          "title": "18_request_logger — Method, URL, status code, and latency logger (`res.on('finish')`) (Q59)",
+          "title": "18_supertest_api — Headless Express integration testing using `supertest` (Q57)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/18_request_logger"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/18_supertest_api"
         },
         {
           "number": 85,
           "label": "Lab 19",
-          "title": "19_app_error_hierarchy — Extensible `AppError` class hierarchy with HTTP status codes (Q61)",
+          "title": "19_crud_rest_api — Full in-memory CRUD REST API (GET, POST, PUT, DELETE) (Q58)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/19_app_error_hierarchy"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/19_crud_rest_api"
         },
         {
           "number": 86,
           "label": "Lab 20",
-          "title": "20_async_handler_wrapper — Express 4 `asyncHandler` wrapper catching promise rejections (Q63)",
+          "title": "20_request_logger — Method, URL, status code, and latency logger (`res.on('finish')`) (Q59)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 16,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/20_async_handler_wrapper"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/20_request_logger"
+        },
+        {
+          "number": 87,
+          "label": "Lab 21",
+          "title": "21_app_error_hierarchy — Extensible `AppError` class hierarchy with HTTP status codes (Q61)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/21_app_error_hierarchy"
+        },
+        {
+          "number": 88,
+          "label": "Lab 22",
+          "title": "22_async_handler_wrapper — Express 4 `asyncHandler` wrapper catching promise rejections (Q63)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 16,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/02_express_auth_middleware/22_async_handler_wrapper"
         }
       ]
     },
     {
       "id": 17,
       "name": "Lab · Product-Startup Systems, Caching & Scale",
-      "fullName": "Lab · Product-Startup Systems, Caching & Scale (4 Drills)",
-      "range": "Lab 21 – Lab 24",
-      "questionCount": 4,
+      "fullName": "Lab · Product-Startup Systems, Caching & Scale (9 Drills)",
+      "range": "Lab 23 – Lab 31",
+      "questionCount": 9,
       "questions": [
-        {
-          "number": 87,
-          "label": "Lab 21",
-          "title": "21_graceful_shutdown — Server connection draining on `SIGINT`/`SIGTERM` (Q24)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/21_graceful_shutdown"
-        },
-        {
-          "number": 88,
-          "label": "Lab 22",
-          "title": "22_in_memory_rate_limiter — Fixed-window IP request throttling returning 429 + `Retry-After` (Q62)",
-          "priority": "P0",
-          "type": "LAB",
-          "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/22_in_memory_rate_limiter"
-        },
         {
           "number": 89,
           "label": "Lab 23",
-          "title": "23_csv_line_stream — Memory-safe CSV stream parser with chunk boundaries, batching & backpressure (Q64)",
+          "title": "23_graceful_shutdown — Server connection draining on `SIGINT`/`SIGTERM` (Q24)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/23_csv_line_stream"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/23_graceful_shutdown"
         },
         {
           "number": 90,
           "label": "Lab 24",
-          "title": "24_in_memory_ttl_cache — In-memory key-value cache with automatic TTL expiration (Q66)",
+          "title": "24_in_memory_rate_limiter — Fixed-window IP request throttling returning 429 + `Retry-After` (Q62)",
           "priority": "P0",
           "type": "LAB",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/24_in_memory_ttl_cache"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/24_in_memory_rate_limiter"
+        },
+        {
+          "number": 91,
+          "label": "Lab 25",
+          "title": "25_csv_line_stream — Memory-safe CSV stream parser with chunk boundaries, batching & backpressure (Q64)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/25_csv_line_stream"
+        },
+        {
+          "number": 92,
+          "label": "Lab 26",
+          "title": "26_in_memory_ttl_cache — In-memory key-value cache with automatic TTL expiration (Q66)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/26_in_memory_ttl_cache"
+        },
+        {
+          "number": 93,
+          "label": "Lab 27",
+          "title": "27_async_concurrency_pool — Bounded async worker pool (`runWithConcurrency`) preserving result order (Q22, Q25)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/27_async_concurrency_pool"
+        },
+        {
+          "number": 94,
+          "label": "Lab 28",
+          "title": "28_lru_ttl_cache — O(1) bounded-capacity LRU cache with TTL expiration (Q52, Q66)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/28_lru_ttl_cache"
+        },
+        {
+          "number": 95,
+          "label": "Lab 29",
+          "title": "29_retry_backoff_timeout — Exponential backoff retries + `AbortController` timeouts (`TimeoutError`) (Q27)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/29_retry_backoff_timeout"
+        },
+        {
+          "number": 96,
+          "label": "Lab 30",
+          "title": "30_idempotency_single_flight — Single-flight promise deduplication & `Idempotency-Key` middleware (Q40, Q52)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/30_idempotency_single_flight"
+        },
+        {
+          "number": 97,
+          "label": "Lab 31",
+          "title": "31_worker_threads_offload — Offloading CPU-bound calculations to `worker_threads` off the event loop (Q10, Q22)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 17,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/nodejs/lab/exercises/03_systems_caching_scale/31_worker_threads_offload"
         }
       ]
     }

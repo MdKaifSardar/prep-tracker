@@ -19,9 +19,9 @@
     "id": "nodejs",
     "name": "Node.js & Express.js",
     "category": "interview_qa",
-    "totalQuestions": 90,
+    "totalQuestions": 97,
     "sectionCount": 17,
-    "fileSizeKb": "42.7"
+    "fileSizeKb": "45.6"
   },
   {
     "id": "react",
