@@ -76,10 +76,10 @@ export default function DashboardPage() {
             return;
           }
 
-          // Auto-migrate SQL target to 70 if it was still at the old 40
-          if (docSnap.id === "sql" && data.target === 40) {
-            setDoc(doc(db, "topics", "sql"), { target: 70 }, { merge: true }).catch(console.error);
-            data.target = 70;
+          // Auto-sync SQL target to 76 (70 Qs + 6 Optimization Labs)
+          if (docSnap.id === "sql" && data.target < 76) {
+            setDoc(doc(db, "topics", "sql"), { target: 76 }, { merge: true }).catch(console.error);
+            data.target = 76;
           }
 
           // Auto-sync JavaScript target to 95 (73 Core Qs + 22 Array & String Drills)

@@ -59,6 +59,13 @@ function parseStandardQuestions(sub) {
       const qType = m[3] ? m[3].replace(/[\[\]]/g, '') : 'Q';
       let title = m[4].trim();
 
+      let leetcodeUrl;
+      const lcMatch = title.match(/^\[([^\]]+)\]\((https:\/\/leetcode\.com\/problems\/[^)]+)\)(.*)$/);
+      if (lcMatch) {
+        leetcodeUrl = lcMatch[2].trim();
+        title = `${lcMatch[1].trim()}${lcMatch[3]}`;
+      }
+
       const githubUrl = `${GITHUB_REPO_BASE}/${sub.file}#${qNum}-${slugify(title.slice(0, 60))}`;
 
       const qObj = {
@@ -66,6 +73,7 @@ function parseStandardQuestions(sub) {
         title,
         priority,
         type: qType,
+        ...(leetcodeUrl ? { leetcodeUrl } : {}),
         sectionId: currentSection ? currentSection.id : 1,
         githubUrl,
       };
@@ -470,8 +478,8 @@ function parseSqlPractice(sub) {
 }
 
 const SUBJECT_CONFIGS = [
-  { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions, extraSheet: { file: 'javascript/answers/js-array-string-practice.md', sectionName: 'JS Array & String Practice' } },
-  { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions },
+  { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
+  { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions, labFile: 'sql/lab/README.md' },
   { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions, labFile: 'nodejs/lab/README.md' },
   { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions, labFile: 'react/lab/README.md' },
   { id: 'mongodb', name: 'MongoDB', file: 'mongodb/mongodb-interview-questions.md', parser: parseStandardQuestions },

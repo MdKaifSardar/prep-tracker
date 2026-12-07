@@ -736,230 +736,208 @@
     },
     {
       "id": 17,
-      "name": "JS Array & String Practice",
-      "fullName": "JS Array & String Practice (22 Drills)",
-      "range": "Drill 01 – Drill 22",
+      "name": "Array & String Practice",
+      "fullName": "Array & String Practice",
+      "range": "#74 – #95",
       "questionCount": 22,
       "questions": [
         {
           "number": 74,
-          "label": "Drill 01",
-          "title": "LeetCode 344: Reverse String",
+          "title": "LeetCode 344: Reverse String — Reverse a character array in-place with $O(1)$ extra memory.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#74-leetcode-344-reverse-string-reverse-a-character-array-in-"
         },
         {
           "number": 75,
-          "label": "Drill 02",
-          "title": "LeetCode 557: Reverse Words in a String III",
+          "title": "LeetCode 557: Reverse Words in a String III — Reverse characters of each word in a sentence while preserving whitespace order.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#75-leetcode-557-reverse-words-in-a-string-iii-reverse-charac"
         },
         {
           "number": 76,
-          "label": "Drill 03",
-          "title": "LeetCode 151: Reverse Words in a String",
+          "title": "LeetCode 151: Reverse Words in a String — Normalize multiple spaces and reverse word order cleanly using `trim()` + regex `split()`.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#76-leetcode-151-reverse-words-in-a-string-normalize-multiple"
         },
         {
           "number": 77,
-          "label": "Drill 04",
-          "title": "LeetCode 14: Longest Common Prefix",
+          "title": "LeetCode 14: Longest Common Prefix — Find the longest common prefix string across an array of strings.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#77-leetcode-14-longest-common-prefix-find-the-longest-common"
         },
         {
           "number": 78,
-          "label": "Drill 05",
-          "title": "LeetCode 58: Length of Last Word",
+          "title": "LeetCode 58: Length of Last Word — Return the length of the final non-space word without allocating extra split arrays.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#78-leetcode-58-length-of-last-word-return-the-length-of-the"
         },
         {
           "number": 79,
-          "label": "Drill 06",
-          "title": "LeetCode 443: String Compression",
+          "title": "LeetCode 443: String Compression — Compress consecutive repeating characters in-place and return the new array length.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#79-leetcode-443-string-compression-compress-consecutive-repe"
         },
         {
           "number": 80,
-          "label": "Drill 07",
-          "title": "LeetCode 1: Two Sum",
+          "title": "LeetCode 1: Two Sum — Find indices of two numbers adding up to target in $O(n)$ time using a `Map`.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/two-sum/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#80-leetcode-1-two-sum-find-indices-of-two-numbers-adding-up"
         },
         {
           "number": 81,
-          "label": "Drill 08",
-          "title": "LeetCode 217: Contains Duplicate",
+          "title": "LeetCode 217: Contains Duplicate — Detect duplicates in $O(n)$ time using a `Set`.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#81-leetcode-217-contains-duplicate-detect-duplicates-in-on"
         },
         {
           "number": 82,
-          "label": "Drill 09",
-          "title": "LeetCode 242: Valid Anagram",
+          "title": "LeetCode 242: Valid Anagram — Check character frequency equality using `Map` / fixed frequency array.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#82-leetcode-242-valid-anagram-check-character-frequency-equa"
         },
         {
           "number": 83,
-          "label": "Drill 10",
-          "title": "LeetCode 49: Group Anagrams",
+          "title": "LeetCode 49: Group Anagrams — Group anagrams using canonical sorted or frequency keys in a `Map`.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#83-leetcode-49-group-anagrams-group-anagrams-using-canonical"
         },
         {
           "number": 84,
-          "label": "Drill 11",
-          "title": "LeetCode 387: First Unique Character in a String",
+          "title": "LeetCode 387: First Unique Character in a String — Find the index of the first non-repeating character via two-pass frequency counting.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/first-unique-character-in-a-string/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#84-leetcode-387-first-unique-character-in-a-string-find-the"
         },
         {
           "number": 85,
-          "label": "Drill 12",
-          "title": "LeetCode 349: Intersection of Two Arrays",
+          "title": "LeetCode 349: Intersection of Two Arrays — Compute unique array intersection in $O(n + m)$ time using `Set`.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#85-leetcode-349-intersection-of-two-arrays-compute-unique-ar"
         },
         {
           "number": 86,
-          "label": "Drill 13",
-          "title": "LeetCode 125: Valid Palindrome",
+          "title": "LeetCode 125: Valid Palindrome — Verify alphanumeric palindrome symmetry ignoring case with two pointers.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#86-leetcode-125-valid-palindrome-verify-alphanumeric-palindr"
         },
         {
           "number": 87,
-          "label": "Drill 14",
-          "title": "LeetCode 26: Remove Duplicates from Sorted Array",
+          "title": "LeetCode 26: Remove Duplicates from Sorted Array — Deduplicate a sorted array in-place using slow/fast write pointers.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#87-leetcode-26-remove-duplicates-from-sorted-array-deduplica"
         },
         {
           "number": 88,
-          "label": "Drill 15",
-          "title": "LeetCode 283: Move Zeroes",
+          "title": "LeetCode 283: Move Zeroes — Shift all zeroes to the end in-place while preserving non-zero relative order.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#88-leetcode-283-move-zeroes-shift-all-zeroes-to-the-end-in-p"
         },
         {
           "number": 89,
-          "label": "Drill 16",
-          "title": "LeetCode 88: Merge Sorted Array",
+          "title": "LeetCode 88: Merge Sorted Array — Merge two sorted arrays in-place from back to front without overwriting elements.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#89-leetcode-88-merge-sorted-array-merge-two-sorted-arrays-in"
         },
         {
           "number": 90,
-          "label": "Drill 17",
-          "title": "LeetCode 189: Rotate Array",
+          "title": "LeetCode 189: Rotate Array — Rotate an array right by $k$ steps in-place via the three-reverse trick.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#90-leetcode-189-rotate-array-rotate-an-array-right-by-k-st"
         },
         {
           "number": 91,
-          "label": "Drill 18",
-          "title": "LeetCode 268: Missing Number",
+          "title": "LeetCode 268: Missing Number — Find the single missing integer in $[0, n]$ in $O(1)$ space via math sum or XOR.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#91-leetcode-268-missing-number-find-the-single-missing-integ"
         },
         {
           "number": 92,
-          "label": "Drill 19",
-          "title": "LeetCode 121: Best Time to Buy and Sell Stock",
+          "title": "LeetCode 121: Best Time to Buy and Sell Stock — Track running minimum buy price to compute maximum single-transaction profit.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#92-leetcode-121-best-time-to-buy-and-sell-stock-track-runnin"
         },
         {
           "number": 93,
-          "label": "Drill 20",
-          "title": "LeetCode 53: Maximum Subarray",
+          "title": "LeetCode 53: Maximum Subarray — Find the maximum contiguous subarray sum in $O(n)$ time using Kadane's algorithm.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#93-leetcode-53-maximum-subarray-find-the-maximum-contiguous"
         },
         {
           "number": 94,
-          "label": "Drill 21",
-          "title": "LeetCode 3: Longest Substring Without Repeating Characters",
+          "title": "LeetCode 3: Longest Substring Without Repeating Characters — Maintain a sliding window with last-seen character indices in a `Map`.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#94-leetcode-3-longest-substring-without-repeating-characters"
         },
         {
           "number": 95,
-          "label": "Drill 22",
-          "title": "LeetCode 20: Valid Parentheses",
+          "title": "LeetCode 20: Valid Parentheses — Validate nested bracket matching in $O(n)$ time using a stack (`push`/`pop`).",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
           "sectionId": 17,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/answers/js-array-string-practice.md"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#95-leetcode-20-valid-parentheses-validate-nested-bracket-mat"
         }
       ]
     }

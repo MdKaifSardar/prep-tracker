@@ -5,15 +5,15 @@
     "category": "interview_qa",
     "totalQuestions": 95,
     "sectionCount": 17,
-    "fileSizeKb": "44.1"
+    "fileSizeKb": "46.3"
   },
   {
     "id": "sql",
     "name": "SQL & Query Engineering",
     "category": "interview_qa",
-    "totalQuestions": 70,
-    "sectionCount": 10,
-    "fileSizeKb": "37.6"
+    "totalQuestions": 76,
+    "sectionCount": 11,
+    "fileSizeKb": "41.1"
   },
   {
     "id": "nodejs",
