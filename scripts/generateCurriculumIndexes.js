@@ -478,7 +478,7 @@ function parseSqlPractice(sub) {
 }
 
 const SUBJECT_CONFIGS = [
-  { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions },
+  { id: 'javascript', name: 'JavaScript', file: 'javascript/javascript-interview-questions.md', parser: parseStandardQuestions, labFile: 'javascript/lab/README.md' },
   { id: 'sql', name: 'SQL & Query Engineering', file: 'sql/sql-interview-questions.md', parser: parseStandardQuestions, labFile: 'sql/lab/README.md' },
   { id: 'nodejs', name: 'Node.js & Express.js', file: 'nodejs/nodejs-interview-questions.md', parser: parseStandardQuestions, labFile: 'nodejs/lab/README.md' },
   { id: 'react', name: 'React & Next.js', file: 'react/react-interview-questions.md', parser: parseStandardQuestions, labFile: 'react/lab/README.md' },

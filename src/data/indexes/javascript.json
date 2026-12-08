@@ -2,7 +2,7 @@
   "id": "javascript",
   "name": "JavaScript",
   "category": "interview_qa",
-  "totalQuestions": 95,
+  "totalQuestions": 114,
   "githubFilePath": "javascript/javascript-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md",
   "sections": [
@@ -938,6 +938,204 @@
           "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
           "sectionId": 17,
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/javascript/javascript-interview-questions.md#95-leetcode-20-valid-parentheses-validate-nested-bracket-mat"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Lab · Output & Debugging Traps",
+      "fullName": "Lab · Output & Debugging Traps (4 Drills)",
+      "range": "Lab 01 – Lab 04",
+      "questionCount": 4,
+      "questions": [
+        {
+          "number": 96,
+          "label": "Lab 01",
+          "title": "01_hoisting_and_loop_closures — Fix `var` hoisting trap and `for (var i...)` async loop closure bug (Q52, Q53)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 18,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/01_debugging_and_traps/01_hoisting_and_loop_closures"
+        },
+        {
+          "number": 97,
+          "label": "Lab 02",
+          "title": "02_this_binding_and_stale_closure — Fix detached callback `this` binding and stale closure state (Q54, Q58)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 18,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/01_debugging_and_traps/02_this_binding_and_stale_closure"
+        },
+        {
+          "number": 98,
+          "label": "Lab 03",
+          "title": "03_event_loop_execution_order — Sync vs `Promise` / `async-await` microtasks vs `setTimeout` macrotasks (Q55, Q56)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 18,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/01_debugging_and_traps/03_event_loop_execution_order"
+        },
+        {
+          "number": 99,
+          "label": "Lab 04",
+          "title": "04_async_bug_fixes — Fix `await` inside `forEach()`, unhandled rejections, and async race conditions (Q57)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 18,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/01_debugging_and_traps/04_async_bug_fixes"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Lab · High-Yield Polyfills & Core Utilities",
+      "fullName": "Lab · High-Yield Polyfills & Core Utilities (7 Drills)",
+      "range": "Lab 05 – Lab 11",
+      "questionCount": 7,
+      "questions": [
+        {
+          "number": 100,
+          "label": "Lab 05",
+          "title": "05_array_reduce_polyfill — `Array.prototype.myReduce` with empty array & sparse/missing `initialValue` handling (Q59)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/05_array_reduce_polyfill"
+        },
+        {
+          "number": 101,
+          "label": "Lab 06",
+          "title": "06_debounce — Closure-based `debounce(fn, delay, { leading })` preserving `this` + `.cancel()` (Q60)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/06_debounce"
+        },
+        {
+          "number": 102,
+          "label": "Lab 07",
+          "title": "07_throttle — Interval-gated `throttle(fn, limit)` preserving `this` and args (Q61)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/07_throttle"
+        },
+        {
+          "number": 103,
+          "label": "Lab 08",
+          "title": "08_promise_all_polyfill — `myPromiseAll(iterable)` with order preservation, fast-reject, and non-promise items (Q62)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/08_promise_all_polyfill"
+        },
+        {
+          "number": 104,
+          "label": "Lab 09",
+          "title": "09_memoize — `memoize(fn, keyResolver)` caching results across calls with `this` forwarding (Q63)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/09_memoize"
+        },
+        {
+          "number": 105,
+          "label": "Lab 10",
+          "title": "10_custom_event_emitter — `EventEmitter` (`on`, `emit`, `once`, `off`, `listenerCount`) (Q64)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/10_custom_event_emitter"
+        },
+        {
+          "number": 106,
+          "label": "Lab 11",
+          "title": "11_deep_clone — `deepClone(value)` supporting objects, arrays, `Date`, `RegExp`, `Map`, `Set` & circular refs (Q65)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 19,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/02_polyfills_and_utilities/11_deep_clone"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Lab · Practical JS Modules & Web Coding",
+      "fullName": "Lab · Practical JS Modules & Web Coding (8 Drills)",
+      "range": "Lab 12 – Lab 19",
+      "questionCount": 8,
+      "questions": [
+        {
+          "number": 107,
+          "label": "Lab 12",
+          "title": "12_deep_flatten — Recursive/iterative `flatten(arr, depth = Infinity)` without `.flat()` (Q66)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/12_deep_flatten"
+        },
+        {
+          "number": 108,
+          "label": "Lab 13",
+          "title": "13_group_by_and_dedupe — `groupBy(arr, keyOrFn)` and `dedupeById(arr)` using `reduce` & `Map` (Q67)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/13_group_by_and_dedupe"
+        },
+        {
+          "number": 109,
+          "label": "Lab 14",
+          "title": "14_flat_to_tree — $O(n)$ `buildTree(items)` converting `{ id, parentId }` lists into nested trees (Q68)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/14_flat_to_tree"
+        },
+        {
+          "number": 110,
+          "label": "Lab 15",
+          "title": "15_deep_equal_and_get — `deepEqual(a, b)` and nested path lookup `get(obj, path, defaultValue)` (Q69)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/15_deep_equal_and_get"
+        },
+        {
+          "number": 111,
+          "label": "Lab 16",
+          "title": "16_retry_with_backoff — `sleep(ms)` and async `retryWithBackoff(fn, retries, delayMs)` (Q70)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/16_retry_with_backoff"
+        },
+        {
+          "number": 112,
+          "label": "Lab 17",
+          "title": "17_async_concurrency_limit — `runWithConcurrencyLimit(tasks, limit)` worker pool preserving output order (Q71)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/17_async_concurrency_limit"
+        },
+        {
+          "number": 113,
+          "label": "Lab 18",
+          "title": "18_curry_and_bind — `curry(fn)` multi-call partial application and `Function.prototype.myBind` (Q72)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/18_curry_and_bind"
+        },
+        {
+          "number": 114,
+          "label": "Lab 19",
+          "title": "19_abort_fetch_and_ttl_storage — Stale-request-safe `createAbortableSearch(fetcher)` + `createTtlStorage(storage)` (Q73)",
+          "priority": "P0",
+          "type": "LAB",
+          "sectionId": 20,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/javascript/lab/exercises/03_practical_js_modules/19_abort_fetch_and_ttl_storage"
         }
       ]
     }

@@ -82,10 +82,10 @@ export default function DashboardPage() {
             data.target = 76;
           }
 
-          // Auto-sync JavaScript target to 95 (73 Core Qs + 22 Array & String Drills)
-          if (docSnap.id === "javascript" && data.target !== 95) {
-            setDoc(doc(db, "topics", "javascript"), { target: 95 }, { merge: true }).catch(console.error);
-            data.target = 95;
+          // Auto-sync JavaScript target to 114 (95 Qs + 19 Non-LeetCode Labs)
+          if (docSnap.id === "javascript" && data.target < 114) {
+            setDoc(doc(db, "topics", "javascript"), { target: 114 }, { merge: true }).catch(console.error);
+            data.target = 114;
           }
 
           // Auto-sync NodeJS (66 Qs + 31 Labs = 97) and React (75 Qs + 20 Labs = 95)
