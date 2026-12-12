@@ -11,9 +11,9 @@
     "id": "sql",
     "name": "SQL & Query Engineering",
     "category": "interview_qa",
-    "totalQuestions": 76,
+    "totalQuestions": 93,
     "sectionCount": 11,
-    "fileSizeKb": "41.1"
+    "fileSizeKb": "50.5"
   },
   {
     "id": "nodejs",
