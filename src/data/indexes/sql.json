@@ -2,7 +2,7 @@
   "id": "sql",
   "name": "SQL & Query Engineering",
   "category": "interview_qa",
-  "totalQuestions": 76,
+  "totalQuestions": 93,
   "githubFilePath": "sql/sql-interview-questions.md",
   "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md",
   "sections": [
@@ -402,8 +402,8 @@
       "id": 9,
       "name": "Fundamental Screening & Warm-Up Blueprints",
       "fullName": "Fundamental Screening & Warm-Up Blueprints",
-      "range": "#41 – #55",
-      "questionCount": 15,
+      "range": "#41 – #61",
+      "questionCount": 21,
       "questions": [
         {
           "number": 41,
@@ -539,6 +539,60 @@
           "leetcodeUrl": "https://leetcode.com/problems/average-time-of-process-per-machine/",
           "sectionId": 9,
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#55-lc-1661-average-time-of-process-per-machine-compute-the-a"
+        },
+        {
+          "number": 56,
+          "title": "LC 181: Employees Earning More Than Their Managers — Identify employees whose salary exceeds their manager's salary using a self-join (`e.managerId = m.id`).",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/employees-earning-more-than-their-managers/",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#56-lc-181-employees-earning-more-than-their-managers-identif"
+        },
+        {
+          "number": 57,
+          "title": "LC 183: Customers Who Never Order — Find customers with zero orders using an anti-join (`LEFT JOIN ... WHERE o.id IS NULL` or `NOT EXISTS`).",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/customers-who-never-order/",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#57-lc-183-customers-who-never-order-find-customers-with-zero"
+        },
+        {
+          "number": 58,
+          "title": "LC 176: Second Highest Salary — Return the second highest distinct salary (or `NULL` if none exists) using `MAX()` filtering or a scalar subquery.",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#58-lc-176-second-highest-salary-return-the-second-highest-di"
+        },
+        {
+          "number": 59,
+          "title": "LC 182: Duplicate Emails — Find all duplicate email addresses in `Person` using `GROUP BY email HAVING COUNT(*) > 1`.",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#59-lc-182-duplicate-emails-find-all-duplicate-email-addresse"
+        },
+        {
+          "number": 60,
+          "title": "LC 1075: Project Employees I — Report the average experience years of all employees per project rounded to 2 decimal places (`JOIN` + `ROUND(AVG(...), 2)`).",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/project-employees-i/",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#60-lc-1075-project-employees-i-report-the-average-experience"
+        },
+        {
+          "number": 61,
+          "title": "LC 1179: Reformat Department Table — Pivot monthly revenue rows into 12 month columns per department using conditional aggregation (`MAX(CASE WHEN month = '...' THEN revenue END)`).",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/reformat-department-table/",
+          "sectionId": 9,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#61-lc-1179-reformat-department-table-pivot-monthly-revenue-r"
         }
       ]
     },
@@ -546,143 +600,242 @@
       "id": 10,
       "name": "Advanced High-ROI LeetCode Blueprints",
       "fullName": "Advanced High-ROI LeetCode Blueprints",
-      "range": "#56 – #70",
-      "questionCount": 15,
+      "range": "#62 – #87",
+      "questionCount": 26,
       "questions": [
         {
-          "number": 56,
+          "number": 62,
           "title": "LC 550: Game Play Analysis IV — Calculate Day-1 user retention fraction: players who logged in again on the exact day after their very first login date.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/game-play-analysis-iv/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#56-lc-550-game-play-analysis-iv-calculate-day-1-user-retenti"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#62-lc-550-game-play-analysis-iv-calculate-day-1-user-retenti"
         },
         {
-          "number": 57,
+          "number": 63,
           "title": "LC 1204: Last Person to Fit in the Bus — Find the last person who can board a weight-constrained bus using a cumulative running sum with a threshold cutoff.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/last-person-to-fit-in-the-bus/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#57-lc-1204-last-person-to-fit-in-the-bus-find-the-last-perso"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#63-lc-1204-last-person-to-fit-in-the-bus-find-the-last-perso"
         },
         {
-          "number": 58,
+          "number": 64,
           "title": "LC 1907: Count Salary Categories — Categorize bank accounts into salary tiers, preserving zero-count categories without dropping rows using `UNION ALL`.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/count-salary-categories/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#58-lc-1907-count-salary-categories-categorize-bank-accounts"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#64-lc-1907-count-salary-categories-categorize-bank-accounts"
         },
         {
-          "number": 59,
+          "number": 65,
           "title": "LC 1164: Product Price at a Given Date — Retrieve product prices as of a specific historical date, falling back to initial default prices for products without prior updates.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/product-price-at-a-given-date/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#59-lc-1164-product-price-at-a-given-date-retrieve-product-pr"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#65-lc-1164-product-price-at-a-given-date-retrieve-product-pr"
         },
         {
-          "number": 60,
+          "number": 66,
           "title": "LC 626: Exchange Seats — Swap consecutive seat IDs for students, leaving the last student in place if the total count is odd.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/exchange-seats/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#60-lc-626-exchange-seats-swap-consecutive-seat-ids-for-stude"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#66-lc-626-exchange-seats-swap-consecutive-seat-ids-for-stude"
         },
         {
-          "number": 61,
+          "number": 67,
           "title": "LC 1934: Confirmation Rate — Calculate user signup confirmation rates using a `LEFT JOIN` and conditional average (`AVG(CASE WHEN action = 'confirmed' THEN 1 ELSE 0 END)`).",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/confirmation-rate/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#61-lc-1934-confirmation-rate-calculate-user-signup-confirmat"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#67-lc-1934-confirmation-rate-calculate-user-signup-confirmat"
         },
         {
-          "number": 62,
+          "number": 68,
           "title": "LC 1174: Immediate Food Delivery II — Calculate the percentage of immediate orders among first-time customer orders.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/immediate-food-delivery-ii/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#62-lc-1174-immediate-food-delivery-ii-calculate-the-percenta"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#68-lc-1174-immediate-food-delivery-ii-calculate-the-percenta"
         },
         {
-          "number": 63,
+          "number": 69,
           "title": "LC 602: Friend Requests II: Who Has the Most Friends — Find the person with the most friends and their friend count by aggregating bidirectional friendship pairs with `UNION ALL`.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#63-lc-602-friend-requests-ii-who-has-the-most-friends-find"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#69-lc-602-friend-requests-ii-who-has-the-most-friends-find"
         },
         {
-          "number": 64,
+          "number": 70,
           "title": "LC 1341: Movie Rating — Combine results for the most active reviewer and highest-rated movie in a specific month using `UNION ALL` across independent queries.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/movie-rating/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#64-lc-1341-movie-rating-combine-results-for-the-most-active"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#70-lc-1341-movie-rating-combine-results-for-the-most-active"
         },
         {
-          "number": 65,
+          "number": 71,
           "title": "LC 1795: Rearrange Products Table — Unpivot columns into rows without vendor-specific unpivot operators using `UNION ALL` while filtering out `NULL` store prices.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/rearrange-products-table/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#65-lc-1795-rearrange-products-table-unpivot-columns-into-row"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#71-lc-1795-rearrange-products-table-unpivot-columns-into-row"
         },
         {
-          "number": 66,
+          "number": 72,
           "title": "LC 1251: Average Selling Price — Compute the weighted average selling price per product across dynamic date-range pricing intervals.",
           "priority": "P0",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/average-selling-price/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#66-lc-1251-average-selling-price-compute-the-weighted-averag"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#72-lc-1251-average-selling-price-compute-the-weighted-averag"
         },
         {
-          "number": 67,
+          "number": 73,
           "title": "LC 1633: Percentage of Users Attended a Contest — Calculate contest attendance percentage rounded to two decimal places, ordered by percentage descending.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/percentage-of-users-attended-a-contest/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#67-lc-1633-percentage-of-users-attended-a-contest-calculate"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#73-lc-1633-percentage-of-users-attended-a-contest-calculate"
         },
         {
-          "number": 68,
+          "number": 74,
           "title": "LC 610: Triangle Judgement — Validate whether three line segments can form a valid triangle using the Triangle Inequality Theorem (`x + y > z AND ...`).",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/triangle-judgement/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#68-lc-610-triangle-judgement-validate-whether-three-line-seg"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#74-lc-610-triangle-judgement-validate-whether-three-line-seg"
         },
         {
-          "number": 69,
+          "number": 75,
           "title": "LC 1667: Fix Names in a Table — Fix string capitalization so only the first character is uppercase and the rest lowercase using `UPPER()`, `LOWER()`, and `SUBSTRING()`.",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/fix-names-in-a-table/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#69-lc-1667-fix-names-in-a-table-fix-string-capitalization-so"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#75-lc-1667-fix-names-in-a-table-fix-string-capitalization-so"
         },
         {
-          "number": 70,
+          "number": 76,
           "title": "LC 1527: Patients With a Condition — Filter text fields for a specific medical prefix code using pattern matching (`LIKE 'DIAB1%' OR LIKE '% DIAB1%'`).",
           "priority": "P1",
           "type": "Q",
           "leetcodeUrl": "https://leetcode.com/problems/patients-with-a-condition/",
           "sectionId": 10,
-          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#70-lc-1527-patients-with-a-condition-filter-text-fields-for"
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#76-lc-1527-patients-with-a-condition-filter-text-fields-for"
+        },
+        {
+          "number": 77,
+          "title": "LC 177: Nth Highest Salary — Return the $N$-th highest distinct salary using `DENSE_RANK() OVER (ORDER BY salary DESC)` or `LIMIT 1 OFFSET N-1`.",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/nth-highest-salary/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#77-lc-177-nth-highest-salary-return-the-n-th-highest-disti"
+        },
+        {
+          "number": 78,
+          "title": "LC 180: Consecutive Numbers — Find numbers appearing at least three times consecutively using `LAG()` / `LEAD()` window offsets.",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/consecutive-numbers/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#78-lc-180-consecutive-numbers-find-numbers-appearing-at-leas"
+        },
+        {
+          "number": 79,
+          "title": "LC 1321: Restaurant Growth — Compute a 7-day moving sum and average across daily totals using `ROWS` / `RANGE BETWEEN 6 PRECEDING AND CURRENT ROW`.",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/restaurant-growth/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#79-lc-1321-restaurant-growth-compute-a-7-day-moving-sum-and"
+        },
+        {
+          "number": 80,
+          "title": "LC 585: Investments in 2016 — Sum policy values matching shared `tiv_2015` and unique `(lat, lon)` coordinates using dual `COUNT(*) OVER (PARTITION BY ...)` windows.",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/investments-in-2016/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#80-lc-585-investments-in-2016-sum-policy-values-matching-sha"
+        },
+        {
+          "number": 81,
+          "title": "LC 1270: All People Report to the Given Manager — Traverse an employee reporting hierarchy up to 3 levels deep using self-joins or a recursive CTE.",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/all-people-report-to-the-given-manager/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#81-lc-1270-all-people-report-to-the-given-manager-traverse-a"
+        },
+        {
+          "number": 82,
+          "title": "LC 178: Rank Scores — Rank scores from highest to lowest without gaps between ties using `DENSE_RANK() OVER (ORDER BY score DESC)`.",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/rank-scores/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#82-lc-178-rank-scores-rank-scores-from-highest-to-lowest-wit"
+        },
+        {
+          "number": 83,
+          "title": "LC 185: Department Top Three Salaries — Find employees earning top 3 distinct salaries per department using `DENSE_RANK() OVER (PARTITION BY departmentId ORDER BY salary DESC)`.",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/department-top-three-salaries/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#83-lc-185-department-top-three-salaries-find-employees-earni"
+        },
+        {
+          "number": 84,
+          "title": "LC 534: Game Play Analysis III — Compute cumulative games played per player over time using `SUM(games_played) OVER (PARTITION BY player_id ORDER BY event_date)`.",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/game-play-analysis-iii/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#84-lc-534-game-play-analysis-iii-compute-cumulative-games-pl"
+        },
+        {
+          "number": 85,
+          "title": "LC 1193: Monthly Transactions I — Aggregate monthly transaction counts, approved counts, and totals per country using conditional aggregation (`SUM(CASE WHEN state = 'approved' ...)`).",
+          "priority": "P0",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/monthly-transactions-i/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#85-lc-1193-monthly-transactions-i-aggregate-monthly-transact"
+        },
+        {
+          "number": 86,
+          "title": "LC 1285: Find the Start and End Number of Continuous Ranges — Group contiguous integer sequences into `[start_id, end_id]` ranges using the `log_id - ROW_NUMBER() OVER (ORDER BY log_id)` Gaps & Islands trick.",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/find-the-start-and-end-number-of-continuous-ranges/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#86-lc-1285-find-the-start-and-end-number-of-continuous-ranges"
+        },
+        {
+          "number": 87,
+          "title": "LC 1454: Active Users — Identify users logging in for 5 or more consecutive days by deduplicating `(id, login_date)` and applying the date-minus-`ROW_NUMBER()` Gaps & Islands pattern.",
+          "priority": "P1",
+          "type": "Q",
+          "leetcodeUrl": "https://leetcode.com/problems/active-users/",
+          "sectionId": 10,
+          "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/blob/main/sql/sql-interview-questions.md#87-lc-1454-active-users-identify-users-logging-in-for-5-or-m"
         }
       ]
     },
@@ -694,7 +847,7 @@
       "questionCount": 6,
       "questions": [
         {
-          "number": 71,
+          "number": 88,
           "label": "Lab 01",
           "title": "01_composite_index_prefix — Composite index design & Leftmost Prefix Rule eliminating `SCAN` + `TEMP B-TREE` (Q39)",
           "priority": "P0",
@@ -703,7 +856,7 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/sql/lab/exercises/01_composite_index_prefix"
         },
         {
-          "number": 72,
+          "number": 89,
           "label": "Lab 02",
           "title": "02_sargable_query_rewrite — SARGable predicate rewrites turning full scans into index seeks (Q38)",
           "priority": "P0",
@@ -712,7 +865,7 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/sql/lab/exercises/02_sargable_query_rewrite"
         },
         {
-          "number": 73,
+          "number": 90,
           "label": "Lab 03",
           "title": "03_covering_index_only_scan — Covering index design achieving `USING COVERING INDEX` (index-only scan) (DBMS Q27)",
           "priority": "P0",
@@ -721,7 +874,7 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/sql/lab/exercises/03_covering_index_only_scan"
         },
         {
-          "number": 74,
+          "number": 91,
           "label": "Lab 04",
           "title": "04_partial_and_expression_index — Partial index (`WHERE deleted_at IS NULL`) and `LOWER(email)` expression index (PG Q9)",
           "priority": "P0",
@@ -730,7 +883,7 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/sql/lab/exercises/04_partial_and_expression_index"
         },
         {
-          "number": 75,
+          "number": 92,
           "label": "Lab 05",
           "title": "05_keyset_pagination_seek — Tie-safe keyset cursor pagination `(created_at, id)` via index seek (Q40)",
           "priority": "P0",
@@ -739,7 +892,7 @@
           "githubUrl": "https://github.com/MdKaifSardar/Interview-Prep/tree/main/sql/lab/exercises/05_keyset_pagination_seek"
         },
         {
-          "number": 76,
+          "number": 93,
           "label": "Lab 06",
           "title": "06_constraints_upsert_triggers — `CHECK` constraints, atomic `ON CONFLICT DO UPDATE` upsert & `AFTER UPDATE` triggers (PG Q13, DBMS Q53)",
           "priority": "P0",
